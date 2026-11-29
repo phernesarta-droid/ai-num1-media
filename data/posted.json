@@ -660,5 +660,31 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-11-29-poland-palantir-maven-deal",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-11-29",
+    "format": "news",
+    "story_key": "poland-palantir-maven-defense-deal",
+    "headline": "لهستان برای استفاده از هوش مصنوعی در ارتش، قرارداد ۳۰۰ میلیون دلاری با Palantir امضا کرد",
+    "items": [],
+    "source_urls": [
+      "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense",
+      "https://notesfrompoland.com/2026/11/27/poland-signs-300m-deal-with-palantir-for-ai-powered-battlefield-software-platform/"
+    ],
+    "posted_at": "2026-11-29T05:47:58+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/11/2026-11-29-poland-palantir-maven-deal-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/11/2026-11-29-poland-palantir-maven-deal-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/11/2026-11-29-poland-palantir-maven-deal-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/11/2026-11-29-poland-palantir-maven-deal-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/11/2026-11-29-poland-palantir-maven-deal-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/11/2026-11-29-poland-palantir-maven-deal-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
