@@ -1,0 +1,44 @@
+{
+  "id": "2026-11-29-poland-palantir-maven-deal",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "poland-palantir-maven-defense-deal",
+  "date": "2026-11-29",
+  "tag": "هوش مصنوعی و امنیت",
+  "headline": "لهستان برای استفاده از هوش مصنوعی در ارتش، قرارداد ۳۰۰ میلیون دلاری با Palantir امضا کرد",
+  "cover_title": "قرارداد ۳۰۰ میلیون دلاری لهستان با Palantir برای هوش مصنوعی نظامی",
+  "hook": "لهستان یکی از بزرگ‌ترین گام‌های تحول ارتش خود را با یک پلتفرم هوش مصنوعی آمریکایی برمی‌دارد.",
+  "summary": "وزارت دفاع لهستان روز ۲۷ نوامبر قراردادی پنج‌ساله با Palantir برای استفاده از Maven Smart System، پلتفرم هوش مصنوعی نظامی که ناتو و ارتش آمریکا هم از آن استفاده می‌کنند، امضا کرد. ارزش آن به برآورد وزیر دفاع حدود ۳۰۰ میلیون دلار است و او می‌گوید کنترل داده‌ها و سرورها در دست لهستان می‌ماند. به نوشتهٔ Bloomberg، این تصمیم برخلاف تلاش برخی کشورهای اروپایی برای کاهش وابستگی به فناوری آمریکاست.",
+  "keywords": ["هوش مصنوعی نظامی", "Palantir", "لهستان"],
+  "question": "به نظر شما کشورها باید برای هوش مصنوعی نظامی به شرکت‌های خارجی تکیه کنند یا فناوری خودشان را بسازند؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "big": "۳۰۰ میلیون",
+      "title": "قرارداد پنج‌سالهٔ لهستان با Palantir",
+      "body": "وزارت دفاع لهستان روز ۲۷ نوامبر این قرارداد را امضا کرد. به برآورد وزیر دفاع، ارزش آن حدود ۳۰۰ میلیون دلار است."
+    },
+    {
+      "kicker": "این نرم‌افزار چیست؟",
+      "title": "پلتفرم هوش مصنوعی برای میدان نبرد",
+      "body": "نام آن Maven Smart System است؛ پلتفرمی مبتنی بر هوش مصنوعی که ناتو و ارتش آمریکا هم از آن استفاده می‌کنند."
+    },
+    {
+      "kicker": "موضع لهستان",
+      "title": "«یکی از بزرگ‌ترین گام‌ها»",
+      "body": "وزیر دفاع لهستان این قرارداد را از بزرگ‌ترین گام‌ها در تحول ارتش خواند و گفت کنترل داده‌ها و سرورها در دست لهستان می‌ماند."
+    },
+    {
+      "kicker": "زمینهٔ اروپایی",
+      "title": "خلاف جریان در اروپا",
+      "body": "به نوشتهٔ Bloomberg، این تصمیم برخلاف تلاش برخی متحدان اروپایی برای کاهش وابستگی به فناوری آمریکایی در توان دفاعی حیاتی است."
+    }
+  ],
+  "image_prompt": "A vast abstract dark terrain seen from high above at night with no text or labels, thin glowing cyan lines connecting distant points of light across it like a quiet network, minimalist conceptual metaphor for an AI-assisted defense network",
+  "sources": [
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-11-27/poland-signs-300-million-palantir-deal-to-use-ai-for-defense"},
+    {"name": "Notes from Poland", "url": "https://notesfrompoland.com/2026/11/27/poland-signs-300m-deal-with-palantir-for-ai-powered-battlefield-software-platform/"}
+  ],
+  "hashtags": ["لهستان", "Palantir", "هوش_مصنوعی_نظامی", "ناتو", "هوش_مصنوعی"]
+}
