@@ -686,5 +686,28 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-11-30-amazon-aws-quick-docs-sheets-slides",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-11-30",
+    "format": "news",
+    "story_key": "aws-quick-docs-sheets-slides-launch",
+    "headline": "Amazon با ابزارهای متن، جدول و اسلاید هوش مصنوعی به رقابت با Microsoft و Google آمد",
+    "items": [],
+    "source_urls": [
+      "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+      "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+      "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
+    ],
+    "posted_at": "2026-11-30T16:53:27+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/11/2026-11-30-amazon-aws-quick-docs-sheets-slides.mp4",
+    "video_path": "posts/2026/11/2026-11-30-amazon-aws-quick-docs-sheets-slides.mp4",
+    "duration": 29.74,
+    "voice": false,
+    "music": "Decisions",
+    "webhook_status": 200
   }
 ]
