@@ -1,0 +1,35 @@
+{
+  "id": "2026-11-30-amazon-aws-quick-docs-sheets-slides",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "aws-quick-docs-sheets-slides-launch",
+  "date": "2026-11-30",
+  "tag": "محصول جدید",
+  "headline": "Amazon با ابزارهای متن، جدول و اسلاید هوش مصنوعی به رقابت با Microsoft و Google آمد",
+  "hook": "Amazon با ابزارهای متن، جدول و اسلاید مبتنی بر هوش مصنوعی مستقیم سراغ رقابت با Office آمده است.",
+  "summary": "AWS روز ۳۰ نوامبر سه ابزار هوش مصنوعی برای کار معرفی کرد تا با Microsoft و Google رقابت کند: Quick Docs برای متن، Quick Sheets برای جدول و Quick Slides برای ارائه. در این ابزارها ایجنت‌های هوش مصنوعی کنار کاربران ویرایش می‌کنند و تغییراتشان قابل ردیابی است، و فایل‌های Word و Excel و PowerPoint هم وارد و خارج می‌شوند. پیش‌نمایش Quick Docs از دسامبر و دو ابزار دیگر از ژانویه عرضه می‌شود.",
+  "keywords": ["Amazon", "ابزار هوش مصنوعی", "Microsoft"],
+  "question": "به نظر شما ایجنت‌هایی که کنار شما سند را ویرایش می‌کنند، کار تیمی را راحت‌تر می‌کنند یا شلوغ‌تر؟",
+  "reel": {
+    "hook": "رقیب تازهٔ Office آمد؟",
+    "points": [
+      "AWS سه ابزار تازه برای متن، جدول و اسلاید معرفی کرد",
+      "ایجنت‌های هوش مصنوعی کنار کاربران ویرایش و کامنت می‌کنند",
+      "پیش‌نمایش ابزار متن از دسامبر؛ جدول و اسلاید از ژانویه"
+    ],
+    "image_prompts": [
+      "Three floating abstract panels of soft colored light in dark space, one with flowing wave lines, one with a smooth grid of glowing cells, one with simple glowing shapes, completely without text, metaphor for documents, spreadsheets and slides",
+      "A slim vertical beam of cyan light gliding across a smooth blank panel of soft light in darkness, metaphor for an AI agent editing alongside you",
+      "Two small orbs of light, one warm amber and one cyan, working together to arrange glowing blocks into a neat structure in dark space, metaphor for human and AI collaboration",
+      "A huge calm sunrise over a dark sea with three bright beams of light rising from the horizon, metaphor for a new launch",
+      "A vast plain of soft light squares at night with two tall glowing towers and a new third tower rising between them, metaphor for competition among giants"
+    ]
+  },
+  "sources": [
+    {"name": "Amazon", "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"},
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"}
+  ],
+  "hashtags": ["Amazon", "AWS", "ابزار_هوش_مصنوعی", "Microsoft", "هوش_مصنوعی"]
+}
