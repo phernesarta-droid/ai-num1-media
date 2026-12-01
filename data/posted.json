@@ -710,5 +710,32 @@
     "music": "Decisions",
     "webhook_status": 200,
     "video_removed_at": "2026-11-30T17:08:29+00:00"
+  },
+  {
+    "id": "2026-12-01-china-humanoid-robot-export-controls",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-01",
+    "format": "news",
+    "story_key": "china-humanoid-robot-export-controls",
+    "headline": "چین صادرات ربات‌های انسان‌نمای بزرگ و فناوری آن‌ها را محدود کرد",
+    "items": [],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html",
+      "https://www.bloomberg.com/news/articles/2026-11-30/china-curbs-some-humanoid-robot-exports-over-security-concerns",
+      "https://www.scmp.com/tech/tech-war/article/3376332/china-imposes-new-robot-export-controls-tech-rivalry-us-intensifies"
+    ],
+    "posted_at": "2026-12-01T05:48:12+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-01-china-humanoid-robot-export-controls-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-01-china-humanoid-robot-export-controls-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-01-china-humanoid-robot-export-controls-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-01-china-humanoid-robot-export-controls-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-01-china-humanoid-robot-export-controls-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-01-china-humanoid-robot-export-controls-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
