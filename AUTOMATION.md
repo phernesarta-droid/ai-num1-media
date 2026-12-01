@@ -209,6 +209,10 @@ highlighted), over the concept images, with the music track at full Instagram lo
   question). It differs from the caption `hook`.
 - `reel.points`: **2–3** key facts, each **≤90 characters**, one fact per point, only what the sources agree on.
   Avoid "today/امروز" unless it really happened on the post date.
+- On-screen reel text (hook, headline, points, question) is laid out word by word right-to-left, so a multi-word
+  English name such as `Nemotron 4` or `Quick Docs` comes out reversed or split across lines. Keep English names
+  on screen to **one word** (e.g. «نسل چهارم Nemotron») and put the full name in the caption. Also avoid a Persian
+  comma between two English words (`Amazon، Viasat`); join them with «و» instead.
 - The reel must stay 20–30 s: the whole on-screen text (hook + headline + points + question) should be about
   **45–65 words**. If it is longer, the script reads faster; if it still does not fit, it stops with
   `reel text too long`: shorten the points.
