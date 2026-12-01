@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-01-nvidia-nemotron-4-open-models",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "nvidia-nemotron-4-announcement",
+  "date": "2026-12-01",
+  "tag": "مدل جدید",
+  "headline": "Nvidia خانوادهٔ تازه‌ای از مدل‌های باز برای ایجنت‌های کدنویسی معرفی کرد",
+  "hook": "Nvidia که بیشتر با تراشه‌هایش شناخته می‌شود، حالا خانوادهٔ تازه‌ای از مدل‌های باز هوش مصنوعی برای ایجنت‌ها معرفی کرده است.",
+  "summary": "Nvidia روز ۱ دسامبر Nemotron 4 را معرفی کرد؛ خانواده‌ای از مدل‌های باز و چندوجهی با معماری تازه که برای ایجنت‌های کدنویسی و کارهای دانشی طولانی‌مدت ساخته شده است. این خانواده سه اندازه دارد: Ultra برای برنامه‌ریزی پیشرفته، Super برای ایجنت‌ها و Lightning برای کارهای پرتکرار. اولین مدل، Nemotron 4 Super، اوایل ۲۰۲۷ عرضه می‌شود.",
+  "keywords": [
+    "Nvidia",
+    "Nemotron 4",
+    "ایجنت‌های کدنویسی"
+  ],
+  "question": "برای کارهای واقعی خودتان مدل هوش مصنوعی باز را ترجیح می‌دهید یا مدل بسته، و چرا؟",
+  "reel": {
+    "hook": "مدل باز تازهٔ Nvidia",
+    "points": [
+      "نسل چهارم Nemotron خانواده‌ای از مدل‌های باز و چندوجهی برای ایجنت‌هاست",
+      "سه اندازه: Ultra برای برنامه‌ریزی، Super برای ایجنت و Lightning برای کارهای پرتکرار",
+      "نسخهٔ Super اوایل ۲۰۲۷ عرضه می‌شود و بقیه بعد از آن"
+    ],
+    "image_prompts": [
+      "A massive open doorway of cyan and violet light standing in a dark vast hall, beams of light pouring out freely in every direction, metaphor for open AI models",
+      "Three crystal structures of light in small, medium and large sizes standing side by side on a dark reflective floor, metaphor for a family of models",
+      "A tireless glowing robotic arm of light assembling an intricate floating structure of blocks in dark space, metaphor for coding agents",
+      "A soft sunrise just beginning over a distant dark horizon with a calm sea below, metaphor for an upcoming release",
+      "Many small orbs of light flowing along countless thin paths into one bright hub at night, metaphor for many developers building on open models"
+    ]
+  },
+  "sources": [
+    {
+      "name": "NVIDIA Newsroom",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+    },
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-nemotron-4-open-models.html"
+    }
+  ],
+  "hashtags": [
+    "Nvidia",
+    "Nemotron",
+    "مدل_باز",
+    "ایجنت_هوش_مصنوعی",
+    "هوش_مصنوعی"
+  ]
+}
