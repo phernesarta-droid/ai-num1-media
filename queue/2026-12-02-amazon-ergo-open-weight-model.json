@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-02-amazon-ergo-open-weight-model",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "amazon-ergo-open-weight-model",
+  "date": "2026-12-02",
+  "tag": "مدل جدید",
+  "headline": "Amazon با Ergo اولین مدل وزن‌باز خود را برای کدنویسی و ایجنت‌ها منتشر کرد",
+  "cover_title": "Amazon با Ergo اولین مدل وزن‌باز خود را منتشر کرد",
+  "hook": "Amazon حالا مدلی منتشر کرده که هر شرکتی می‌تواند وزن‌هایش را دانلود کند و روی سرورهای خودش اجرا کند.",
+  "summary": "Amazon روز ۱ دسامبر در کنفرانس re:Invent مدل Ergo را معرفی کرد؛ اولین مدل وزن‌باز این شرکت با ۱٫۱ تریلیون پارامتر که برای کدنویسی و ایجنت‌ها ساخته شده و تا یک میلیون توکن را پردازش می‌کند. قیمت آن در Bedrock یک دلار برای هر میلیون توکن ورودی و سه دلار برای خروجی است و وزن‌هایش در Hugging Face منتشر شده است.",
+  "keywords": ["Amazon", "مدل وزن‌باز", "Ergo"],
+  "question": "به نظر شما با ورود Amazon، رقابت مدل‌های باز به نفع شرکت‌های آمریکایی پیش می‌رود یا چینی‌ها همچنان جلوترند؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "اولین مدل وزن‌باز Amazon",
+      "body": "Amazon روز ۱ دسامبر در کنفرانس re:Invent مدل Ergo را معرفی کرد؛ اولین مدل وزن‌باز این شرکت که برای کدنویسی و ایجنت‌ها ساخته شده است."
+    },
+    {
+      "kicker": "عدد مهم",
+      "big": "۱ میلیون",
+      "title": "حافظهٔ یک میلیون توکنی",
+      "body": "Ergo مدلی از نوع «ترکیب متخصصان» با ۱٫۱ تریلیون پارامتر است که برای هر توکن ۵۵ میلیارد پارامتر فعال دارد و تا یک میلیون توکن ورودی را پردازش می‌کند."
+    },
+    {
+      "kicker": "قیمت و سرعت",
+      "title": "ارزان و سریع روی تراشه‌های Amazon",
+      "body": "قیمت آن در Bedrock یک دلار برای هر میلیون توکن ورودی و سه دلار برای خروجی است و روی تراشه‌های Trainium بیش از ۴۰۰ توکن در ثانیه تولید می‌کند."
+    },
+    {
+      "kicker": "چرا مهم است؟",
+      "title": "اجرا روی سرورهای خود شرکت‌ها",
+      "body": "وزن‌های Ergo در Hugging Face منتشر شده و شرکت‌ها می‌توانند آن را روی زیرساخت خودشان اجرا کنند. CNBC این عرضه را هم‌زمان با احتمال سخت‌گیری آمریکا بر مدل‌های چینی می‌داند."
+    }
+  ],
+  "image_prompt": "A massive open chest made of glowing translucent light standing on a dark plain at night, streams of luminous particles flowing out of it freely into the sky, minimalist conceptual metaphor for releasing open model weights",
+  "sources": [
+    {"name": "Amazon", "url": "https://www.aboutamazon.com/amazon-ergo"},
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"}
+  ],
+  "hashtags": ["Amazon", "AWS", "مدل_باز", "کدنویسی", "هوش_مصنوعی"]
+}
