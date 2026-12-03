@@ -787,5 +787,32 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-03-nvidia-chips-diverted-china-testimony",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-03",
+    "format": "news",
+    "story_key": "nvidia-chips-diverted-china-testimony",
+    "headline": "به گفته نمایندگان کنگره، مدیرعامل Nvidia زیر سوگند پذیرفت که بخشی از تراشه‌هایش به چین رسیده است",
+    "items": [],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html",
+      "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china",
+      "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"
+    ],
+    "posted_at": "2026-12-03T05:50:25+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-03-nvidia-chips-diverted-china-testimony-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-03-nvidia-chips-diverted-china-testimony-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-03-nvidia-chips-diverted-china-testimony-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-03-nvidia-chips-diverted-china-testimony-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-03-nvidia-chips-diverted-china-testimony-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-03-nvidia-chips-diverted-china-testimony-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
