@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-03-openai-dots-chatgpt-plus",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "openai-dots-chatgpt-plus-rollout",
+  "date": "2026-12-03",
+  "tag": "ایجنت",
+  "headline": "ایجنت همیشه‌روشن OpenAI حالا به کاربران اشتراک ۲۰ دلاری Plus هم رسید",
+  "hook": "دستیاری که وقتی شما گفتگو را می‌بندید هم به کارش ادامه می‌دهد، حالا با اشتراک ۲۰ دلاری ChatGPT Plus در دسترس است.",
+  "summary": "OpenAI روز ۲ دسامبر ایجنت‌های Dots را برای مشترکان ChatGPT Plus در سراسر جهان فعال کرد. Dots که از سپتامبر معرفی شده‌اند، ایجنت‌های همیشه‌روشنی هستند که کارهای جاری را بر عهده می‌گیرند و بین گفتگوها هم پیش می‌برند. کاربران در یک صفحهٔ فعالیت تازه می‌توانند کارهای در حال اجرا را ببینند و هر کدام را متوقف کنند؛ امکان پیام دادن به Dots هنوز فقط برای بخشی از کاربران Pro فعال است.",
+  "keywords": ["OpenAI", "ChatGPT Plus", "ایجنت‌های همیشه‌روشن"],
+  "question": "حاضرید به یک ایجنت اجازه بدهید وقتی شما نیستید کارهایتان را پیش ببرد؟ چه کاری را به آن می‌سپارید؟",
+  "reel": {
+    "hook": "ایجنت همیشه‌روشن OpenAI",
+    "points": [
+      "ایجنت‌های Dots بین گفتگوها هم کار را ادامه می‌دهند",
+      "حالا با اشتراک ۲۰ دلاری Plus در سراسر جهان فعال است",
+      "در صفحهٔ فعالیت، کارها را می‌بینید و هر کدام را متوقف می‌کنید"
+    ],
+    "image_prompts": [
+      "A small glowing orb of cyan light hovering beside a dark quiet desk at night, a soft trail showing it moving on its own, metaphor for an always-on digital assistant",
+      "A path of softly lit stepping stones continuing across a dark calm lake while the shore behind is empty and still, metaphor for work that keeps progressing on its own",
+      "Countless small points of light spreading across a dark globe seen from space, metaphor for a worldwide rollout",
+      "A floating translucent control panel of light with several glowing progress bars and one bright pause symbol shape, dark background, metaphor for monitoring and stopping tasks",
+      "A single empty chair facing a large window with a glowing city skyline at night, a faint cyan light orb waiting beside it, metaphor for trusting an assistant while you are away"
+    ]
+  },
+  "sources": [
+    {"name": "OpenAI", "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"}
+  ],
+  "hashtags": ["OpenAI", "ChatGPT", "ایجنت_هوش_مصنوعی", "دستیار_هوشمند", "هوش_مصنوعی"]
+}
