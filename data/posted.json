@@ -814,5 +814,29 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-03-openai-dots-chatgpt-plus",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-03",
+    "format": "news",
+    "story_key": "openai-dots-chatgpt-plus-rollout",
+    "headline": "ایجنت همیشه‌روشن OpenAI حالا به کاربران اشتراک ۲۰ دلاری Plus هم رسید",
+    "items": [],
+    "source_urls": [
+      "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "https://www.bloomberg.com/news/articles/2026-12-02/openai-rolls-out-its-always-on-agent-dots-to-more-users",
+      "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+    ],
+    "posted_at": "2026-12-03T16:51:39+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-03-openai-dots-chatgpt-plus.mp4",
+    "video_path": "posts/2026/12/2026-12-03-openai-dots-chatgpt-plus.mp4",
+    "duration": 29.18,
+    "voice": false,
+    "music": "Blue Feather",
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-03T17:06:41+00:00"
   }
 ]
