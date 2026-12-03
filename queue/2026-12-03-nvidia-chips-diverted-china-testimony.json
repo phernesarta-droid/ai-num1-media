@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-03-nvidia-chips-diverted-china-testimony",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "nvidia-chips-diverted-china-testimony",
+  "date": "2026-12-03",
+  "tag": "سیاست تراشه",
+  "headline": "به گفته نمایندگان کنگره، مدیرعامل Nvidia زیر سوگند پذیرفت که بخشی از تراشه‌هایش به چین رسیده است",
+  "cover_title": "اعتراف زیر سوگند؟ تراشه‌های Nvidia به چین رسیده‌اند",
+  "hook": "سال گذشته مدیرعامل Nvidia زیر سوگند گفت هیچ شاهدی از قاچاق تراشه به چین نیست؛ حالا نمایندگان کنگره می‌گویند او حرفش را پس گرفته است.",
+  "summary": "جنسن هوانگ، مدیرعامل Nvidia، در جلسه‌ای غیرعلنی و حدود ۱۲ ساعته در کمیته امور خارجی مجلس نمایندگان آمریکا دربارهٔ قاچاق تراشه به چین پاسخ داد. به گفته نماینده گرگوری میکس، او زیر سوگند پذیرفت که بخشی از تراشه‌های هوش مصنوعی Nvidia به چین منحرف شده است. محور پرسش‌ها شرکت سنگاپوری Megaspeed بود که به‌تازگی در فهرست محدودیت تجاری آمریکا قرار گرفته و هر تخلفی را رد می‌کند.",
+  "keywords": ["Nvidia", "تراشه‌های هوش مصنوعی", "قاچاق تراشه به چین"],
+  "question": "به نظر شما کنترل صادرات تراشه واقعاً جلوی پیشرفت هوش مصنوعی چین را می‌گیرد؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "۱۲ ساعت پرسش در کنگره",
+      "body": "مدیرعامل Nvidia در جلسه‌ای غیرعلنی در کمیته امور خارجی مجلس نمایندگان آمریکا دربارهٔ رسیدن تراشه‌های این شرکت به چین پاسخ داد."
+    },
+    {
+      "kicker": "ادعای نمایندگان",
+      "title": "پذیرش زیر سوگند",
+      "body": "به گفته نماینده گرگوری میکس، هوانگ زیر سوگند پذیرفت که بخشی از تراشه‌های Nvidia به چین منحرف شده است. او در سال ۲۰۲۵ گفته بود هیچ شاهدی از این کار وجود ندارد."
+    },
+    {
+      "kicker": "محور ماجرا",
+      "title": "شرکت سنگاپوری Megaspeed",
+      "body": "این شرکت ارائه‌دهندهٔ خدمات ابری به‌تازگی در فهرست محدودیت تجاری آمریکا قرار گرفته و هر تخلفی را رد می‌کند. هوانگ تعداد تراشه‌های فروخته‌شده به آن را به کنگره نگفت."
+    },
+    {
+      "kicker": "قدم بعدی",
+      "title": "جلسه علنی در سنا",
+      "body": "هوانگ پیش از جلسه علنی کمیته بانکی سنا در ۳ دسامبر نوشت که می‌خواهد «ته این ماجرا را دربیاورد». به گفته دادستان کل آمریکا، خود Nvidia تحت تحقیق نیست."
+    }
+  ],
+  "image_prompt": "A single glowing microchip drifting on a dark ocean at night, thin trails of cyan light leaking from it across the water toward a distant horizon, a tall searchlight beam sweeping above, minimalist conceptual metaphor for hardware slipping across borders",
+  "sources": [
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-02/jensen-huang-admits-nvidia-ai-chips-were-diverted-to-china"},
+    {"name": "Axios", "url": "https://www.axios.com/2026/12/02/jensen-huang-nvidia-gop-rebuke-china-smuggling"}
+  ],
+  "hashtags": ["Nvidia", "تراشه", "کنترل_صادرات", "چین", "هوش_مصنوعی"]
+}
