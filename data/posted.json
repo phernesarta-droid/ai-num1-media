@@ -838,5 +838,31 @@
     "music": "Blue Feather",
     "webhook_status": 200,
     "video_removed_at": "2026-12-03T17:06:41+00:00"
+  },
+  {
+    "id": "2026-12-04-deepseek-open-weight-safety-policy",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-04",
+    "format": "news",
+    "story_key": "deepseek-open-weight-safety-policy",
+    "headline": "DeepSeek ممکن است قوی‌ترین مدل‌هایش را دیگر وزن‌باز منتشر نکند",
+    "items": [],
+    "source_urls": [
+      "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
+      "https://qz.com/deepseek-open-source-limits-safety-policy-120326"
+    ],
+    "posted_at": "2026-12-04T05:47:58+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-04-deepseek-open-weight-safety-policy-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-04-deepseek-open-weight-safety-policy-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-04-deepseek-open-weight-safety-policy-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-04-deepseek-open-weight-safety-policy-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-04-deepseek-open-weight-safety-policy-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-04-deepseek-open-weight-safety-policy-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
