@@ -864,5 +864,29 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-04-minimax-m4-chinese-chips",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-04",
+    "format": "news",
+    "story_key": "minimax-m4-chinese-chips-launch",
+    "headline": "MiniMax مدل M4 را برای اجرا روی تراشه‌های چینی معرفی کرد",
+    "items": [],
+    "source_urls": [
+      "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips",
+      "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips",
+      "https://qz.com/minimax-m4-ai-model-huawei-ascend-chips-120326"
+    ],
+    "posted_at": "2026-12-04T16:50:47+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-04-minimax-m4-chinese-chips.mp4",
+    "video_path": "posts/2026/12/2026-12-04-minimax-m4-chinese-chips.mp4",
+    "duration": 28.14,
+    "voice": false,
+    "music": "Decisions",
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-04T17:05:49+00:00"
   }
 ]

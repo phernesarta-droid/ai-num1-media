@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-04-minimax-m4-chinese-chips",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "minimax-m4-chinese-chips-launch",
+  "date": "2026-12-04",
+  "tag": "مدل جدید",
+  "headline": "MiniMax مدل M4 را برای اجرا روی تراشه‌های چینی معرفی کرد",
+  "hook": "جواب چین به محدودیت تراشه‌های آمریکایی: MiniMax مدل غول‌پیکر M4 را برای اجرا روی تراشه‌های چینی ساخته است.",
+  "summary": "شرکت چینی MiniMax روز ۳ دسامبر مدل M4 را معرفی کرد؛ یک مدل وزن‌باز و چندوجهی با حدود ۲٫۷ تریلیون پارامتر و پنجرهٔ یک میلیون توکنی. به گفتهٔ این شرکت، M4 روی تراشه‌های چینی Huawei Ascend و تراشه‌های بخش T-Head علی‌بابا به‌خوبی اجرا می‌شود. این عرضه پس از قوانین تازهٔ صادراتی آمریکا انجام شد و سهام MiniMax در بورس هنگ‌کنگ جهش بزرگی داشت.",
+  "keywords": ["MiniMax", "تراشه‌های چینی", "مدل وزن‌باز"],
+  "question": "به نظر شما چین می‌تواند بدون تراشه‌های آمریکایی در رقابت هوش مصنوعی جلو بماند؟",
+  "reel": {
+    "hook": "جواب چین به محدودیت تراشه",
+    "points": [
+      "مدل M4 وزن‌باز است با حدود ۲٫۷ تریلیون پارامتر",
+      "برای اجرا روی تراشه‌های چینی بهینه شده است",
+      "بعد از معرفی، سهام MiniMax در هنگ‌کنگ جهش کرد"
+    ],
+    "image_prompts": [
+      "A colossal wall of dark stone with a single narrow gate where a stream of cyan light breaks through, dramatic night sky above, metaphor for getting around a barrier",
+      "An enormous crystalline brain-like structure made of countless tiny glowing nodes floating in a dark void, metaphor for a giant AI model with trillions of parameters",
+      "A new glowing circuit board landscape seen from above at night, built from warm red and cyan light paths, metaphor for homegrown computer chips",
+      "A sharp upward line of bright light rising steeply over a dark city harbor at night, metaphor for a stock market surge",
+      "Two massive glowing towers of light facing each other across a dark ocean, metaphor for a technology race between two powers"
+    ]
+  },
+  "sources": [
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-03/minimax-unveils-new-ai-model-built-to-run-on-chinese-chips"},
+    {"name": "SCMP", "url": "https://www.scmp.com/tech/big-tech/article/3376802/minimax-shares-soar-after-debut-ai-model-built-huawei-alibaba-other-chinese-chips"},
+    {"name": "Quartz", "url": "https://qz.com/minimax-m4-ai-model-huawei-ascend-chips-120326"}
+  ],
+  "hashtags": ["MiniMax", "تراشه", "هوش_مصنوعی_چین", "مدل_باز", "هوش_مصنوعی"]
+}
