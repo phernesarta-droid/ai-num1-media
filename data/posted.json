@@ -888,5 +888,32 @@
     "music": "Decisions",
     "webhook_status": 200,
     "video_removed_at": "2026-12-04T17:05:49+00:00"
+  },
+  {
+    "id": "2026-12-05-openai-revenue-stall-ai-stocks",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-05",
+    "format": "news",
+    "story_key": "openai-q4-revenue-stall-ai-stocks-fall",
+    "headline": "گزارش درجا زدن درآمد OpenAI سهام هوش مصنوعی را به زیر کشید",
+    "items": [],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+      "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "https://www.bloomberg.com/news/newsletters/2026-12-04/openai-s-dour-revenue-report-sours-nascent-ai-recovery"
+    ],
+    "posted_at": "2026-12-05T05:47:41+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-05-openai-revenue-stall-ai-stocks-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-05-openai-revenue-stall-ai-stocks-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-05-openai-revenue-stall-ai-stocks-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-05-openai-revenue-stall-ai-stocks-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-05-openai-revenue-stall-ai-stocks-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-05-openai-revenue-stall-ai-stocks-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
