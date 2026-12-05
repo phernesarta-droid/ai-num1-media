@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-05-doordash-ai-enabled-breach",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "doordash-ai-enabled-data-breach",
+  "date": "2026-12-05",
+  "tag": "امنیت",
+  "headline": "DoorDash می‌گوید هکرها با ابزارهای هوش مصنوعی به اطلاعات کاربرانش در چهار کشور دست یافتند",
+  "hook": "هکرها این بار با کمک هوش مصنوعی سراغ DoorDash رفتند و نام، شماره تلفن و آدرس خانهٔ کاربرانش را برداشتند.",
+  "summary": "سرویس آمریکایی تحویل غذا DoorDash اعلام کرد مهاجمانی با استفاده از ابزارهای هوش مصنوعی به اطلاعات تماس کاربرانش در آمریکا، کانادا، استرالیا و نیوزیلند دست یافته‌اند. در این نشت اطلاعات، نام، ایمیل، شماره تلفن و آدرس تحویل کاربران لو رفته، اما به گفتهٔ شرکت رمزهای عبور و اطلاعات کارت بانکی دسترسی پیدا نشده است. این شرکت نفوذ را در نوامبر کشف کرده و هنوز تعداد افراد آسیب‌دیده را اعلام نکرده است؛ نمونهٔ تازه‌ای از اینکه امنیت سایبری در عصر هوش مصنوعی سخت‌تر شده است.",
+  "keywords": ["DoorDash", "نشت اطلاعات", "امنیت سایبری"],
+  "question": "شما بعد از خبر یک نشت اطلاعات، رمزتان را عوض می‌کنید یا معمولاً بی‌خیال می‌شوید؟",
+  "reel": {
+    "hook": "هک DoorDash با هوش مصنوعی",
+    "points": [
+      "مهاجمان برای نفوذ از ابزارهای هوش مصنوعی کمک گرفتند",
+      "نام، ایمیل، شماره تلفن و آدرس کاربران در چهار کشور لو رفت",
+      "به گفتهٔ شرکت، رمز عبور و کارت بانکی در امان مانده است"
+    ],
+    "image_prompts": [
+      "A dark digital city at night where a single glowing cyan thread snakes through the gaps between buildings like a probing tendril, metaphor for an AI-powered intrusion",
+      "A tireless swarm of tiny glowing drones made of light scanning rows of dark locked doors in a long corridor, metaphor for automated hacking tools",
+      "Many small glowing house-shaped lights on a dark map being quietly lifted upward by thin beams of light, metaphor for stolen home addresses",
+      "A heavy glowing vault safe standing intact and sealed in a dark room while scattered paper-like light fragments drift around it, metaphor for protected passwords and payment data",
+      "A single person seen from behind looking at a dim glowing phone in a dark room, cool cyan light on their shoulders, metaphor for a user checking their account security"
+    ]
+  },
+  "sources": [
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia"},
+    {"name": "Engadget", "url": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/"},
+    {"name": "Quartz", "url": "https://qz.com/doordash-ai-hackers-user-contact-data-breach-120426"}
+  ],
+  "hashtags": ["DoorDash", "امنیت_سایبری", "نشت_اطلاعات", "حریم_خصوصی", "هوش_مصنوعی"]
+}
