@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-05-openai-revenue-stall-ai-stocks",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "openai-q4-revenue-stall-ai-stocks-fall",
+  "date": "2026-12-05",
+  "tag": "اقتصاد",
+  "headline": "گزارش درجا زدن درآمد OpenAI سهام هوش مصنوعی را به زیر کشید",
+  "cover_title": "درآمد OpenAI درجا زد؛ سهام هوش مصنوعی ریخت",
+  "hook": "درآمد OpenAI در دو ماه تقریباً هیچ رشدی نکرده و همین خبر کافی بود تا سهام هوش مصنوعی در یک روز سقوط کند.",
+  "summary": "به گزارش وال‌استریت ژورنال، درآمد سالانه‌شدهٔ OpenAI در پایان نوامبر حدود ۵۰ میلیارد دلار بود؛ تقریباً همان رقم دو ماه قبل و کمتر از هدف داخلی شرکت برای سه‌ماههٔ چهارم. پس از این گزارش، شاخص نزدک روز جمعه حدود ۲٫۳ درصد افت کرد و سهام هوش مصنوعی، از Oracle و CoreWeave تا سازندگان تراشه، به‌شدت ریختند.",
+  "keywords": ["OpenAI", "درآمد OpenAI", "سهام هوش مصنوعی"],
+  "question": "به نظر شما این یک افت موقت است یا نشانهٔ اینکه هیجان سرمایه‌گذاری روی هوش مصنوعی زیادی بالا رفته بود؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "درآمد OpenAI درجا زد",
+      "body": "به گزارش وال‌استریت ژورنال، درآمد سالانه‌شدهٔ OpenAI در پایان نوامبر حدود ۵۰ میلیارد دلار بود؛ تقریباً همان رقم دو ماه قبل و کمتر از هدف داخلی سه‌ماههٔ چهارم."
+    },
+    {
+      "kicker": "عدد مهم",
+      "big": "۵۰ میلیارد",
+      "title": "درآمد سالانه‌شده یعنی چه؟",
+      "body": "OpenAI درآمد اشتراک‌های فعال را با برآوردی از هزینهٔ یک‌سالهٔ مشتریان بر اساس مصرف اخیرشان جمع می‌زند و آن را به دلار گزارش می‌کند."
+    },
+    {
+      "kicker": "واکنش بازار",
+      "big": "۲٫۳٪",
+      "title": "افت شاخص نزدک",
+      "body": "شاخص نزدک روز جمعه حدود ۲٫۳ درصد پایین آمد و سهام Oracle و CoreWeave و سازندگان تراشه که به OpenAI وابسته‌اند، به‌شدت ریختند."
+    },
+    {
+      "kicker": "پاسخ OpenAI",
+      "title": "روند کلی همچنان قوی است",
+      "body": "یک منبع آگاه به CNBC گفت OpenAI روند کلی رشد را همچنان قوی می‌داند و هدف‌های داخلی ممکن است نوسان داشته باشند."
+    }
+  ],
+  "image_prompt": "A tall glowing staircase of cyan light rising into a dark sky that suddenly flattens into a long level platform, a faint red falling line in the distance behind it, minimalist conceptual metaphor for stalled growth and a market drop",
+  "sources": [
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/newsletters/2026-12-04/openai-s-dour-revenue-report-sours-nascent-ai-recovery"}
+  ],
+  "hashtags": ["OpenAI", "نزدک", "سهام_فناوری", "اقتصاد_هوش_مصنوعی", "هوش_مصنوعی"]
+}
