@@ -915,5 +915,29 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-05-doordash-ai-enabled-breach",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-05",
+    "format": "news",
+    "story_key": "doordash-ai-enabled-data-breach",
+    "headline": "DoorDash می‌گوید هکرها با ابزارهای هوش مصنوعی به اطلاعات کاربرانش در چهار کشور دست یافتند",
+    "items": [],
+    "source_urls": [
+      "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+      "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+      "https://qz.com/doordash-ai-hackers-user-contact-data-breach-120426"
+    ],
+    "posted_at": "2026-12-05T16:50:01+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-05-doordash-ai-enabled-breach.mp4",
+    "video_path": "posts/2026/12/2026-12-05-doordash-ai-enabled-breach.mp4",
+    "duration": 29.7,
+    "voice": false,
+    "music": "Dentaneosuchus Hunt",
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-05T17:05:03+00:00"
   }
 ]
