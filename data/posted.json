@@ -937,6 +937,7 @@
     "duration": 29.7,
     "voice": false,
     "music": "Dentaneosuchus Hunt",
-    "webhook_status": 200
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-05T17:05:03+00:00"
   }
 ]
