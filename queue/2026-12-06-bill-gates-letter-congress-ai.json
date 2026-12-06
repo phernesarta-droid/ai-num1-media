@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-06-bill-gates-letter-congress-ai",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "bill-gates-open-letter-congress-ai-regulation",
+  "date": "2026-12-06",
+  "tag": "قانون‌گذاری",
+  "headline": "بیل گیتس در نامه‌ای سرگشاده از کنگره آمریکا خواست قانون‌گذاری هوش مصنوعی را در اولویت بگذارد",
+  "hook": "بیل گیتس، بنیان‌گذار مایکروسافت، می‌گوید نمی‌شود کنترل هوش مصنوعی را به خود شرکت‌های فناوری سپرد.",
+  "summary": "بیل گیتس روز ۴ دسامبر در نامه‌ای سرگشاده از کنگره آمریکا خواست قانون‌گذاری هوش مصنوعی را در اولویت قرار دهد. او پیشنهاد کرده سازندگان پیشرفته‌ترین مدل‌ها پیش از انتشار، ارزیابی‌های ایمنی را با دولت به اشتراک بگذارند و برای همدم‌های هوش مصنوعی که کودکان از آن‌ها استفاده می‌کنند، استاندارد پایه و تأیید سن کاربران اجباری شود. به گفتهٔ گیتس، سپردن نظارت به خود رهبران شرکت‌های فناوری کافی نیست.",
+  "keywords": ["بیل گیتس", "قانون‌گذاری هوش مصنوعی", "همدم‌های هوش مصنوعی"],
+  "question": "به نظر شما قانون‌گذاری سخت‌گیرانه جلوی خطرهای هوش مصنوعی را می‌گیرد یا فقط سرعت پیشرفت را کم می‌کند؟",
+  "reel": {
+    "hook": "نامهٔ بیل گیتس به کنگره",
+    "points": [
+      "قانون‌گذاری هوش مصنوعی باید در اولویت کنگره باشد",
+      "قوی‌ترین مدل‌ها پیش از انتشار، ارزیابی ایمنی را به دولت بدهند",
+      "برای همدم‌های هوش مصنوعی کودکان، استاندارد و تأیید سن لازم است"
+    ],
+    "image_prompts": [
+      "A single glowing envelope of cyan light floating above a long dark marble hall with tall columns, metaphor for an open letter to lawmakers",
+      "A heavy brass gavel made of soft glowing light resting on a dark wooden surface, faint circuit patterns reflected in the polish, metaphor for regulating technology",
+      "A powerful glowing sphere of energy held inside a transparent testing chamber while scanning beams of light inspect it, dark lab, metaphor for safety testing before release",
+      "A small child-sized silhouette seen from behind sitting on the floor of a dim room facing a soft glowing orb companion, a protective translucent shield of light around them, metaphor for protecting children from AI companions",
+      "A balance scale of light in a dark space, one side holding a bright circuit cube and the other a glowing shield, perfectly balanced, metaphor for weighing innovation against safety"
+    ]
+  },
+  "sources": [
+    {"name": "Gates Notes", "url": "https://www.gatesnotes.com/an-open-letter-to-congress"},
+    {"name": "Axios", "url": "https://www.axios.com/2026/12/04/bill-gates-ai-safety-jobs-children-legislation"},
+    {"name": "Quartz", "url": "https://qz.com/bill-gates-ai-leaders-power-regulation-120426"}
+  ],
+  "hashtags": ["بیل_گیتس", "قانون_هوش_مصنوعی", "ایمنی_کودکان", "کنگره_آمریکا", "هوش_مصنوعی"]
+}
