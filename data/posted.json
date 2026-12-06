@@ -939,5 +939,32 @@
     "music": "Dentaneosuchus Hunt",
     "webhook_status": 200,
     "video_removed_at": "2026-12-05T17:05:03+00:00"
+  },
+  {
+    "id": "2026-12-06-youtube-ai-music-payouts-voice-detection",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-06",
+    "format": "news",
+    "story_key": "youtube-ai-music-payouts-voice-detection",
+    "headline": "یوتیوب سهم آهنگ‌های تمام‌هوش‌مصنوعی را از درآمد اشتراک قطع کرد و ابزار تشخیص تقلید صدا ساخت",
+    "items": [],
+    "source_urls": [
+      "https://www.axios.com/2026/12/04/youtube-ai-music-artist-protections",
+      "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "https://www.billboard.com/pro/youtube-demonetizes-ai-music-track-ai-deepfakes/"
+    ],
+    "posted_at": "2026-12-06T05:47:19+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-06-youtube-ai-music-payouts-voice-detection-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-06-youtube-ai-music-payouts-voice-detection-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-06-youtube-ai-music-payouts-voice-detection-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-06-youtube-ai-music-payouts-voice-detection-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-06-youtube-ai-music-payouts-voice-detection-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-06-youtube-ai-music-payouts-voice-detection-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
