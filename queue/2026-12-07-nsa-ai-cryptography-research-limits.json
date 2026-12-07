@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-07-nsa-ai-cryptography-research-limits",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "nsa-weighs-limits-ai-cryptography-research",
+  "date": "2026-12-07",
+  "tag": "امنیت",
+  "headline": "آژانس امنیت ملی آمریکا محدود کردن پژوهش رمزنگاری با هوش مصنوعی را بررسی می‌کند",
+  "cover_title": "هوش مصنوعی رمزها را تهدید می‌کند؟ آمریکا به فکر محدود کردن پژوهش‌ها افتاد",
+  "hook": "هوش مصنوعی آن‌قدر در شکستن رمزنگاری جلو رفته که آژانس امنیت ملی آمریکا به فکر محدود کردن این پژوهش‌ها افتاده است.",
+  "summary": "به گزارش رویترز، آژانس امنیت ملی آمریکا (NSA) در حال بررسی محدودیت‌های گسترده بر پژوهش رمزنگاری با کمک هوش مصنوعی است؛ از جمله الزام مجوز امنیتی برای کارهای حساس و محدود کردن توان کاربران تجاری در یافتن ضعف الگوریتم‌های رمزنگاری. طبق همین گزارش، گوگل، OpenAI و Anthropic به درخواست این آژانس چنین پژوهش‌هایی را متوقف کرده‌اند. این آژانس هنوز این طرح را علناً تأیید نکرده است.",
+  "keywords": ["رمزنگاری", "آژانس امنیت ملی آمریکا", "پژوهش رمزنگاری"],
+  "question": "به نظر شما محدود کردن پژوهش‌ها امنیت ما را بیشتر می‌کند یا فقط کشورهای دیگر را جلو می‌اندازد؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "محدودیت برای پژوهش رمزنگاری",
+      "body": "به گزارش رویترز، آژانس امنیت ملی آمریکا در حال بررسی محدودیت‌های گسترده بر پژوهش‌هایی است که با هوش مصنوعی دنبال ضعف در رمزنگاری می‌گردند."
+    },
+    {
+      "kicker": "گزینه‌های روی میز",
+      "title": "مجوز امنیتی برای پژوهشگران",
+      "body": "از جمله الزام مجوز امنیتی برای کارهای حساس، محدود کردن کاربران تجاری در یافتن ضعف الگوریتم‌ها، و دیدن یافته‌های مهم پیش از انتشار عمومی."
+    },
+    {
+      "kicker": "توقف پژوهش‌ها",
+      "title": "سه شرکت بزرگ دست نگه داشتند",
+      "body": "طبق همین گزارش، گوگل، OpenAI و Anthropic به درخواست این آژانس پژوهش رمزنگاری با هوش مصنوعی را متوقف کرده‌اند."
+    },
+    {
+      "kicker": "ماجرا از کجا شروع شد؟",
+      "title": "ضعف‌هایی که هوش مصنوعی پیدا کرد",
+      "body": "هفتهٔ گذشته آزمایشگاه‌های هوش مصنوعی گفتند مدل‌هایشان ضعف‌های ریاضی در بخشی از رمزنگاری اینترنت پیدا کرده‌اند، اما تهدید فوری نیست. آژانس هنوز طرح را علناً تأیید نکرده است."
+    }
+  ],
+  "image_prompt": "A massive glowing padlock made of intricate lattice patterns of cyan light floating in a dark void, a few hairline cracks of violet light running across it, a ring of translucent barrier walls rising around it, minimalist conceptual metaphor for encryption under pressure and restricted research",
+  "sources": [
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-06/nsa-mulls-curbs-on-ai-powered-cryptography-work-reuters-says"},
+    {"name": "Axios", "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models"}
+  ],
+  "hashtags": ["رمزنگاری", "امنیت_سایبری", "NSA", "پژوهش_هوش_مصنوعی", "هوش_مصنوعی"]
+}
