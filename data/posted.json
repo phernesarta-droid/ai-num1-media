@@ -1017,5 +1017,27 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-07-fbi-warns-ai-automated-hacking",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-07",
+    "format": "news",
+    "story_key": "fbi-psa-ai-automated-attacks-us-targets",
+    "headline": "FBI هشدار داد هکرها با ابزارهای هوش مصنوعی حمله به نهادهای آمریکایی را خودکار کرده‌اند",
+    "items": [],
+    "source_urls": [
+      "https://www.ic3.gov/PSA/2026/PSA261205",
+      "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
+    ],
+    "posted_at": "2026-12-07T16:50:17+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-07-fbi-warns-ai-automated-hacking.mp4",
+    "video_path": "posts/2026/12/2026-12-07-fbi-warns-ai-automated-hacking.mp4",
+    "duration": 28.06,
+    "voice": false,
+    "music": "Decisions",
+    "webhook_status": 200
   }
 ]
