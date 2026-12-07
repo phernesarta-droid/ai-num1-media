@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-07-fbi-warns-ai-automated-hacking",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "fbi-psa-ai-automated-attacks-us-targets",
+  "date": "2026-12-07",
+  "tag": "امنیت",
+  "headline": "FBI هشدار داد هکرها با ابزارهای هوش مصنوعی حمله به نهادهای آمریکایی را خودکار کرده‌اند",
+  "hook": "FBI هشدار داده که هکرها حالا با هوش مصنوعی حمله‌هایشان را خودکار کرده‌اند و سراغ دولت و زیرساخت‌های حیاتی آمریکا رفته‌اند.",
+  "summary": "اداره تحقیقات فدرال آمریکا (FBI) روز ۵ دسامبر در یک اطلاعیهٔ عمومی هشدار داد مهاجمان از ابزارهای هوش مصنوعی برای خودکار کردن نفوذ به نهادهای دولتی و شرکت‌های خصوصی آمریکا استفاده می‌کنند. به گزارش بلومبرگ، این حملات سایبری دست‌کم از اکتبر جریان دارد و زیرساخت‌های حیاتی، نهادهای دولتی و پلیس را هدف گرفته است؛ نشانهٔ دیگری از اینکه امنیت سایبری در عصر هوش مصنوعی سخت‌تر شده است.",
+  "keywords": ["FBI", "حملات سایبری", "امنیت سایبری"],
+  "question": "فکر می‌کنید در جنگ هوش مصنوعی‌ها، دست هکرها بالاتر است یا مدافعان؟",
+  "reel": {
+    "hook": "هشدار FBI درباره هکرهای هوش مصنوعی",
+    "points": [
+      "مهاجمان با ابزارهای هوش مصنوعی نفوذ را خودکار کرده‌اند",
+      "هدف‌ها: نهادهای دولتی، زیرساخت‌های حیاتی و پلیس",
+      "این حمله‌ها دست‌کم از اکتبر ادامه دارد"
+    ],
+    "image_prompts": [
+      "A dark command room seen from behind a lone silhouette facing a wall of red warning lights pulsing in the darkness, metaphor for a security alert",
+      "Countless small glowing robotic insects of cyan light crawling in orderly lines across a dark circuit landscape toward a distant fortress, metaphor for automated cyberattacks",
+      "A vast dark power grid at night with transmission towers glowing faintly while thin red lines of light creep along the cables, metaphor for attacks on critical infrastructure",
+      "A tall glowing hourglass of cyan light in a dark empty space with sand that looks like tiny data particles, metaphor for an ongoing campaign over months",
+      "A glowing shield of cyan light facing a storm of red light shards in a dark void, perfectly balanced tension, metaphor for defenders versus attackers in AI cyberwarfare"
+    ]
+  },
+  "sources": [
+    {"name": "FBI (IC3)", "url": "https://www.ic3.gov/PSA/2026/PSA261205"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-05/fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"}
+  ],
+  "hashtags": ["FBI", "امنیت_سایبری", "حملات_سایبری", "هک", "هوش_مصنوعی"]
+}
