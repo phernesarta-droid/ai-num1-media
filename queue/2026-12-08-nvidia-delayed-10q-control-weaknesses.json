@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-08-nvidia-delayed-10q-control-weaknesses",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "nvidia-delayed-quarterly-filing-control-weaknesses",
+  "date": "2026-12-08",
+  "tag": "اقتصاد",
+  "headline": "Nvidia گزارش فصلی‌اش را به تعویق انداخت و به ضعف جدی در کنترل‌های داخلی اعتراف کرد",
+  "cover_title": "Nvidia گزارش فصلی‌اش را عقب انداخت و به ضعف کنترل‌ها اعتراف کرد",
+  "hook": "Nvidia برای اولین بار از سال ۲۰۰۶ گزارش فصلی‌اش را به‌موقع تحویل نداد و پذیرفت که کنترل‌های داخلی‌اش ضعف جدی دارد.",
+  "summary": "Nvidia روز ۴ دسامبر اعلام کرد گزارش فصلی‌اش را در مهلت مقرر به کمیسیون بورس آمریکا تحویل نمی‌دهد و از ضعف‌های جدی در کنترل‌های داخلی گزارشگری مالی خبر داد. به گفتهٔ شرکت، مدیران ارشد روابط خود را طبق سیاست تعارض منافع گزارش نکرده بودند؛ صورت‌های مالی قبلی اشتباه نبوده، اما سرمایه‌گذاران دیگر نباید به نتیجه‌گیری قبلی دربارهٔ مؤثر بودن این کنترل‌ها تکیه کنند. به گزارش بلومبرگ، Nvidia حالا دنبال اولین مدیر ارشد انطباق خود است.",
+  "keywords": ["Nvidia", "گزارش فصلی", "کنترل‌های داخلی"],
+  "question": "به نظر شما این ماجرا به اعتماد سرمایه‌گذاران به شرکت‌های بزرگ هوش مصنوعی ضربه می‌زند؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "گزارش فصلی عقب افتاد",
+      "body": "Nvidia روز ۴ دسامبر اعلام کرد گزارش فصلی‌اش را در مهلت مقرر به کمیسیون بورس آمریکا نمی‌دهد و قصد دارد آن را در مهلت تمدیدی پنج‌روزه تحویل دهد."
+    },
+    {
+      "kicker": "عدد مهم",
+      "big": "۲۰۰۶",
+      "title": "اولین تأخیر در ۲۰ سال",
+      "body": "به گفتهٔ CNBC، این اولین بار از سپتامبر ۲۰۰۶ است که Nvidia مهلت تحویل گزارش فصلی را از دست می‌دهد."
+    },
+    {
+      "kicker": "مشکل کجاست؟",
+      "title": "ضعف جدی در کنترل‌های داخلی",
+      "body": "به گفتهٔ شرکت، مدیران ارشد روابطشان را طبق سیاست تعارض منافع گزارش نکرده بودند. صورت‌های مالی قبلی اشتباه نبوده، اما ارزیابی قبلی از کنترل‌ها دیگر قابل اتکا نیست."
+    },
+    {
+      "kicker": "قدم بعدی",
+      "title": "جست‌وجوی اولین مدیر انطباق",
+      "body": "به گزارش بلومبرگ، Nvidia یک شرکت کاریابی را برای یافتن اولین مدیر ارشد انطباق خود استخدام کرده؛ کسی که بر رعایت قوانین کنترل صادرات هم نظارت می‌کند."
+    }
+  ],
+  "image_prompt": "A towering glowing glass skyscraper of cyan light at night with one section of its internal frame showing faint violet cracks, an empty glowing clock dial hovering beside it, minimalist conceptual metaphor for a corporate filing delay and weak internal controls",
+  "sources": [
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html"},
+    {"name": "Axios", "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-hires-russell-reynolds-to-find-its-first-ever-chief-compliance-officer"}
+  ],
+  "hashtags": ["Nvidia", "انویدیا", "بورس", "سهام_فناوری", "هوش_مصنوعی"]
+}
