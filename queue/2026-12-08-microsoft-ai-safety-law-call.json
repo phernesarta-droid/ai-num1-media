@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-08-microsoft-ai-safety-law-call",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "microsoft-calls-legal-limits-dangerous-ai",
+  "date": "2026-12-08",
+  "tag": "قانون‌گذاری",
+  "headline": "مایکروسافت خواستار محدودیت قانونی برای خطرناک‌ترین توانایی‌های هوش مصنوعی شد",
+  "hook": "مایکروسافت، یکی از بزرگ‌ترین سازندگان هوش مصنوعی، حالا خودش می‌گوید این فناوری دارد از کنترل خارج می‌شود و قانون لازم است.",
+  "summary": "برد اسمیت، رئیس مایکروسافت، روز ۸ دسامبر در یادداشتی خواستار محدودیت‌های قانونی بر ساخت و استفاده از «خطرناک‌ترین» توانایی‌های هوش مصنوعی شد؛ از جمله توانایی احتمالی شکستن رمزنگاری. او پیشنهاد کرده دولت اختیار قانونی داشته باشد انتشار مدلی را که بیش از حد خطرناک است متوقف یا عقب بیندازد، و ارائه‌دهندگان خدمات ابری مثل بانک‌ها هویت کاربران قوی‌ترین مدل‌ها را بررسی کنند. اسمیت از کنگره خواسته این قانون ایمنی هوش مصنوعی را در سال ۲۰۲۷ تصویب کند.",
+  "keywords": ["مایکروسافت", "ایمنی هوش مصنوعی", "قانون ایمنی هوش مصنوعی"],
+  "question": "به نظر شما شرکتی که خودش هوش مصنوعی می‌سازد، باید قوانین آن را هم پیشنهاد کند؟",
+  "reel": {
+    "hook": "مایکروسافت: هوش مصنوعی قانون لازم دارد",
+    "points": [
+      "قانون باید جلوی خطرناک‌ترین توانایی‌های هوش مصنوعی را بگیرد",
+      "دولت بتواند انتشار مدل‌های بیش از حد خطرناک را متوقف کند",
+      "شرکت‌های ابری مثل بانک‌ها هویت کاربران قوی‌ترین مدل‌ها را بررسی کنند"
+    ],
+    "image_prompts": [
+      "A gigantic glowing sphere of raw energy straining against thin chains of light in a dark vast space, metaphor for powerful AI slipping beyond control",
+      "A tall translucent barrier wall of cyan light standing between a dark city and a storm of violet energy, metaphor for legal limits on dangerous technology",
+      "A massive glowing gate of light slowly closing in front of a bright object on a dark launch platform, metaphor for halting a release",
+      "A single person seen from behind standing before a glowing security checkpoint arch of light with a scanning beam, dark hall, metaphor for identity verification",
+      "A balance scale made of light floating in a dark space, one pan holding a bright circuit cube and the other a glowing law book, metaphor for balancing innovation and regulation"
+    ]
+  },
+  "sources": [
+    {"name": "Microsoft", "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"},
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities"}
+  ],
+  "hashtags": ["Microsoft", "مایکروسافت", "ایمنی_هوش_مصنوعی", "قانون_هوش_مصنوعی", "هوش_مصنوعی"]
+}

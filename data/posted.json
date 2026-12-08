@@ -1067,5 +1067,29 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-08-microsoft-ai-safety-law-call",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-08",
+    "format": "news",
+    "story_key": "microsoft-calls-legal-limits-dangerous-ai",
+    "headline": "مایکروسافت خواستار محدودیت قانونی برای خطرناک‌ترین توانایی‌های هوش مصنوعی شد",
+    "items": [],
+    "source_urls": [
+      "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+      "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+      "https://www.bloomberg.com/news/articles/2026-12-08/microsoft-seeks-legal-limits-on-most-dangerous-ai-capabilities"
+    ],
+    "posted_at": "2026-12-08T16:50:56+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-08-microsoft-ai-safety-law-call.mp4",
+    "video_path": "posts/2026/12/2026-12-08-microsoft-ai-safety-law-call.mp4",
+    "duration": 29.3,
+    "voice": false,
+    "music": "Dentaneosuchus Hunt",
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-08T17:05:58+00:00"
   }
 ]
