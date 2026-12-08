@@ -1040,5 +1040,32 @@
     "music": "Decisions",
     "webhook_status": 200,
     "video_removed_at": "2026-12-07T17:05:19+00:00"
+  },
+  {
+    "id": "2026-12-08-nvidia-delayed-10q-control-weaknesses",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-08",
+    "format": "news",
+    "story_key": "nvidia-delayed-quarterly-filing-control-weaknesses",
+    "headline": "Nvidia گزارش فصلی‌اش را به تعویق انداخت و به ضعف جدی در کنترل‌های داخلی اعتراف کرد",
+    "items": [],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+      "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
+      "https://www.bloomberg.com/news/articles/2026-12-07/nvidia-hires-russell-reynolds-to-find-its-first-ever-chief-compliance-officer"
+    ],
+    "posted_at": "2026-12-08T05:47:58+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-08-nvidia-delayed-10q-control-weaknesses-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-08-nvidia-delayed-10q-control-weaknesses-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-08-nvidia-delayed-10q-control-weaknesses-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-08-nvidia-delayed-10q-control-weaknesses-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-08-nvidia-delayed-10q-control-weaknesses-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-08-nvidia-delayed-10q-control-weaknesses-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
