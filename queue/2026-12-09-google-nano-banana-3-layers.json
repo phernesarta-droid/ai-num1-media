@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-09-google-nano-banana-3-layers",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "google-nano-banana-3-launch",
+  "date": "2026-12-09",
+  "tag": "ابزار تصویر",
+  "headline": "گوگل نانو بنانا ۳ را با ویرایش لایه‌ای عکس معرفی کرد",
+  "cover_title": "نانو بنانا ۳ آمد: هر عکسی را به لایه‌های جدا تبدیل کنید",
+  "hook": "مدل تازهٔ گوگل، نانو بنانا ۳، هر عکس تخت را به لایه‌های جدا تبدیل می‌کند تا فقط همان بخشی را که می‌خواهید عوض کنید.",
+  "summary": "گوگل روز ۸ دسامبر نانو بنانا ۳ (Nano Banana 3) را معرفی کرد؛ نسخهٔ سوم مدل تصویرسازی خود که مهم‌ترین قابلیتش ویرایش لایه‌ای است. این مدل یک عکس را به پس‌زمینه، اشیا و متن جدا می‌کند و پشت هر بخش را هم پر می‌کند. کاربران می‌توانند یک شیء را با لمس یا متن انتخاب کنند، تصویر با پس‌زمینهٔ شفاف بسازند و فونت را با نام بردنش عوض کنند. این ابزار ویرایش عکس در اپ Gemini، جست‌وجوی گوگل و ابزارهای توسعه‌دهندگان در سراسر جهان عرضه می‌شود.",
+  "keywords": ["گوگل", "نانو بنانا", "ویرایش عکس"],
+  "question": "فکر می‌کنید ویرایش لایه‌ای با هوش مصنوعی جای نرم‌افزارهای حرفه‌ای ویرایش عکس را می‌گیرد؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "نسل سوم نانو بنانا",
+      "body": "گوگل روز ۸ دسامبر نسخهٔ سوم مدل تصویرسازی نانو بنانا را معرفی کرد که مهم‌ترین قابلیتش ویرایش لایه‌ای عکس است."
+    },
+    {
+      "kicker": "قابلیت اصلی",
+      "title": "هر عکس، چند لایهٔ جدا",
+      "body": "مدل یک عکس تخت را به پس‌زمینه، اشیا و متن جدا می‌کند و پشت هر بخش را هم پر می‌کند تا یک لایه را بدون خراب کردن بقیه تغییر دهید."
+    },
+    {
+      "kicker": "ویرایش دقیق",
+      "title": "انتخاب با یک لمس",
+      "body": "یک شیء را با لمس، خط‌خطی یا متن انتخاب و ویرایش کنید، تصویر با پس‌زمینهٔ شفاف بسازید و فونت متن را فقط با نام بردنش عوض کنید."
+    },
+    {
+      "kicker": "کجا در دسترس است؟",
+      "title": "عرضه در سراسر جهان",
+      "body": "در اپ جمنای، جست‌وجوی گوگل و ابزارهای توسعه‌دهندگان عرضه می‌شود. بعضی قابلیت‌ها فقط برای اشتراک‌های پولی است و هر تصویر یک نشان‌گذاری نامرئی دارد."
+    }
+  ],
+  "image_prompt": "Several translucent glass panes floating apart in a dark space, each pane holding one part of a glowing landscape scene: sky, mountains, a small house, so together they form one picture, cyan and violet light, minimalist conceptual metaphor for splitting an image into editable layers",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images"}
+  ],
+  "hashtags": ["گوگل", "نانو_بنانا", "ویرایش_عکس", "تولید_تصویر", "هوش_مصنوعی"]
+}
