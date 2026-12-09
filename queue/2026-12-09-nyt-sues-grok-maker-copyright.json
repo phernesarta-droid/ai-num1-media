@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-09-nyt-sues-grok-maker-copyright",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "nyt-sues-spacex-ai-grok-copyright",
+  "date": "2026-12-09",
+  "tag": "حقوقی",
+  "headline": "نیویورک‌تایمز از سازندهٔ Grok به اتهام نقض کپی‌رایت شکایت کرد",
+  "hook": "نیویورک‌تایمز می‌گوید Grok با میلیون‌ها مطلب این روزنامه آموزش دیده و حالا میلیاردها دلار غرامت می‌خواهد.",
+  "summary": "روزنامهٔ نیویورک‌تایمز در دادگاه فدرال سان‌فرانسیسکو از واحد هوش مصنوعی اسپیس‌ایکس، سازندهٔ چت‌بات Grok، شکایت کرد. به ادعای این روزنامه، مدل‌های Grok بدون اجازه با میلیون‌ها اثر دارای کپی‌رایت آن آموزش دیده‌اند و در شکایت نمونه‌هایی از نقل کلمه‌به‌کلمهٔ مقاله‌های تایمز آمده است. نیویورک‌تایمز میلیاردها دلار غرامت خواسته و این شرکت هنوز به شکایت پاسخ نداده است.",
+  "keywords": ["نیویورک‌تایمز", "Grok", "کپی‌رایت"],
+  "question": "به نظر شما شرکت‌های هوش مصنوعی باید برای استفاده از مطالب رسانه‌ها پول بدهند؟",
+  "reel": {
+    "hook": "نیویورک‌تایمز علیه سازندهٔ Grok",
+    "points": [
+      "ادعا: Grok بدون اجازه با میلیون‌ها مطلب تایمز آموزش دیده",
+      "در شکایت، نمونه‌هایی از نقل کلمه‌به‌کلمهٔ مقاله‌ها آمده است",
+      "این روزنامه میلیاردها دلار غرامت می‌خواهد"
+    ],
+    "image_prompts": [
+      "A towering stack of glowing newspapers made of light standing in a dark courtroom-like hall with tall columns, blank pages with no text, metaphor for a newspaper taking legal action",
+      "Countless pages of blank paper glowing softly being pulled into a swirling vortex of cyan light in darkness, metaphor for content used to train an AI model",
+      "Two identical glowing blank sheets of paper floating side by side in a dark space connected by thin beams of light, metaphor for copying text word for word",
+      "A heavy wooden gavel resting on a dark desk under a single warm spotlight, metaphor for a court case",
+      "A balance scale of light in a dark space, one side holding a glowing blank newspaper and the other a bright circuit cube, metaphor for media versus AI companies"
+    ]
+  },
+  "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-08/new-york-times-sues-spacex-s-ai-unit-for-copyright-infringement"},
+    {"name": "Axios", "url": "https://www.axios.com/2026/12/08/new-york-times-nyt-spacex-grok-lawsuit"}
+  ],
+  "hashtags": ["Grok", "نیویورک_تایمز", "کپی_رایت", "رسانه", "هوش_مصنوعی"]
+}
