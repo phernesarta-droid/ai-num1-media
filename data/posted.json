@@ -1091,5 +1091,32 @@
     "music": "Dentaneosuchus Hunt",
     "webhook_status": 200,
     "video_removed_at": "2026-12-08T17:05:58+00:00"
+  },
+  {
+    "id": "2026-12-09-google-nano-banana-3-layers",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-09",
+    "format": "news",
+    "story_key": "google-nano-banana-3-launch",
+    "headline": "گوگل نانو بنانا ۳ را با ویرایش لایه‌ای عکس معرفی کرد",
+    "items": [],
+    "source_urls": [
+      "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "https://www.bloomberg.com/news/articles/2026-12-08/google-debuts-updated-ai-model-for-generating-editing-images"
+    ],
+    "posted_at": "2026-12-09T05:47:16+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-09-google-nano-banana-3-layers-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-09-google-nano-banana-3-layers-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-09-google-nano-banana-3-layers-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-09-google-nano-banana-3-layers-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-09-google-nano-banana-3-layers-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-09-google-nano-banana-3-layers-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
