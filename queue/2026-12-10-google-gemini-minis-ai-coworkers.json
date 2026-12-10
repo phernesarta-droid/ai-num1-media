@@ -1,0 +1,44 @@
+{
+  "id": "2026-12-10-google-gemini-minis-ai-coworkers",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "google-gemini-agent-minis-business-rollout",
+  "date": "2026-12-10",
+  "tag": "ایجنت",
+  "headline": "گوگل ایجنت جمنای را برای کسب‌وکارها گسترش داد و «مینی‌ها»، همکاران مجازی، را معرفی کرد",
+  "cover_title": "همکار مجازی گوگل آمد: ایجنتی با ایمیل و تقویم خودش",
+  "hook": "گوگل حالا همکاران مجازی‌ای می‌سازد که ایمیل، تقویم و کامپیوتر خودشان را دارند و کارهای تکراری تیم را انجام می‌دهند.",
+  "summary": "گوگل روز ۹ دسامبر ایجنت جمنای را برای کسب‌وکارها در سراسر جهان گسترش داد و «مینی‌ها» را در حالت پیش‌نمایش معرفی کرد؛ ایجنت‌هایی که بدون کدنویسی تنظیم می‌شوند و کارهای تکراری را بر عهده می‌گیرند. هر مینی تیمی حساب کاری، ایمیل، فضای ذخیره‌سازی، تقویم و یک کامپیوتر ابری مخصوص خودش دارد، اما برای کارهای حساس باید از یک انسان تأیید بگیرد. این همکار مجازی فعلاً فقط برای مشتریان تجاری گوگل ورک‌اسپیس عرضه می‌شود.",
+  "keywords": ["گوگل", "ایجنت جمنای", "همکار مجازی"],
+  "question": "حاضرید یک همکار مجازی در تیمتان داشته باشید؟ چه کاری را اول به آن می‌سپارید؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "همکاران مجازی گوگل",
+      "body": "گوگل روز ۹ دسامبر ایجنت جمنای را برای کسب‌وکارها در سراسر جهان گسترش داد و «مینی‌ها» را معرفی کرد؛ ایجنت‌هایی که کارهای تکراری را بر عهده می‌گیرند."
+    },
+    {
+      "kicker": "مینی چیست؟",
+      "title": "ایجنتی با ایمیل و تقویم خودش",
+      "body": "هر مینی تیمی حساب کاری، ایمیل، فضای ذخیره‌سازی، تقویم و یک کامپیوتر ابری مخصوص خودش دارد و بدون کدنویسی تنظیم می‌شود."
+    },
+    {
+      "kicker": "کنترل و امنیت",
+      "title": "تأیید انسان برای کارهای حساس",
+      "body": "مینی‌های تیمی به‌طور پیش‌فرض به فایل‌های خصوصی دسترسی ندارند و پیش از انجام کارهای حساس باید از یک انسان تأیید بگیرند."
+    },
+    {
+      "kicker": "چه کسانی؟",
+      "title": "فعلاً فقط برای کسب‌وکارها",
+      "body": "ایجنت جمنای به‌تدریج برای مشتریان طرح‌های تجاری گوگل ورک‌اسپیس عرضه می‌شود و مینی‌ها هنوز پیش‌نمایش‌اند. حساب‌های شخصی فعلاً شامل نمی‌شوند."
+    }
+  ],
+  "image_prompt": "Several small friendly glowing orbs of cyan and violet light hovering around a long dark office table at night, each orb working on its own floating translucent panel of shapes and charts without any text, minimalist conceptual metaphor for AI coworkers handling team tasks",
+  "sources": [
+    {"name": "Google", "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"},
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-09/google-teases-new-ai-minis-to-handle-recurring-business-tasks"}
+  ],
+  "hashtags": ["گوگل", "جمنای", "ایجنت_هوش_مصنوعی", "بهره_وری", "هوش_مصنوعی"]
+}
