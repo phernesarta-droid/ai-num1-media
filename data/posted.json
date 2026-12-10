@@ -1142,5 +1142,32 @@
     "music": "Blue Feather",
     "webhook_status": 200,
     "video_removed_at": "2026-12-09T17:05:27+00:00"
+  },
+  {
+    "id": "2026-12-10-google-gemini-minis-ai-coworkers",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-10",
+    "format": "news",
+    "story_key": "google-gemini-agent-minis-business-rollout",
+    "headline": "گوگل ایجنت جمنای را برای کسب‌وکارها گسترش داد و «مینی‌ها»، همکاران مجازی، را معرفی کرد",
+    "items": [],
+    "source_urls": [
+      "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+      "https://www.bloomberg.com/news/articles/2026-12-09/google-teases-new-ai-minis-to-handle-recurring-business-tasks"
+    ],
+    "posted_at": "2026-12-10T05:48:37+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-10-google-gemini-minis-ai-coworkers-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-10-google-gemini-minis-ai-coworkers-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-10-google-gemini-minis-ai-coworkers-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-10-google-gemini-minis-ai-coworkers-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-10-google-gemini-minis-ai-coworkers-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-10-google-gemini-minis-ai-coworkers-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
