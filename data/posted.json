@@ -1190,6 +1190,7 @@
     "duration": 28.74,
     "voice": false,
     "music": "Decisions",
-    "webhook_status": 200
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-10T17:06:10+00:00"
   }
 ]
