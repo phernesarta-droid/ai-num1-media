@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-10-ai-entry-level-jobs-cost-us-economy",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "implan-ai-entry-level-hiring-gdp-cost",
+  "date": "2026-12-10",
+  "tag": "اشتغال",
+  "headline": "برآورد تازه: کمبود شغل اول جوان‌ها سالی ۱۱ میلیارد دلار به اقتصاد آمریکا ضرر می‌زند",
+  "hook": "طبق برآوردی تازه، کم‌شدن شغل‌های ورودی جوان‌ها در صنایع درگیر با هوش مصنوعی سالانه حدود ۱۱ میلیارد دلار از اقتصاد آمریکا کم می‌کند.",
+  "summary": "شرکت تحلیل اقتصادی ایمپلن (Implan) بر پایهٔ یک مقالهٔ پژوهشی ادارهٔ سرشماری آمریکا برآورد کرده که کارفرمایان در صنایعی که بیشترین تأثیر را از هوش مصنوعی گرفته‌اند، از زمان عرضهٔ ChatGPT در اواخر ۲۰۲۲ حدود ۱۵۹ هزار نیروی ۲۲ تا ۲۴ ساله کمتر جذب کرده‌اند. به گفتهٔ ایمپلن، اثر زنجیره‌ای این کمبود حدود ۷۹٬۵۰۰ شغل دیگر را هم از بین برده و تولید ناخالص داخلی آمریکا را سالانه حدود ۱۱ میلیارد دلار کم می‌کند. خود ایمپلن تأکید کرده که این تحلیل ثابت نمی‌کند مقصر اصلی هوش مصنوعی است و دورکاری و کندی کلی استخدام هم می‌توانند نقش داشته باشند.",
+  "keywords": ["شغل‌های ورودی", "اقتصاد آمریکا", "هوش مصنوعی"],
+  "question": "به نظر شما هوش مصنوعی پیدا کردن اولین شغل را برای جوان‌ها سخت‌تر کرده است؟",
+  "reel": {
+    "hook": "هوش مصنوعی و شغل اول جوان‌ها",
+    "points": [
+      "۱۵۹ هزار جوان ۲۲ تا ۲۴ ساله کمتر در صنایع درگیر با هوش مصنوعی جذب شده‌اند",
+      "اثر زنجیره‌ای: نزدیک ۸۰ هزار شغل دیگر هم از دست رفته است",
+      "اما این برآورد ثابت نمی‌کند مقصر اصلی هوش مصنوعی است"
+    ],
+    "image_prompts": [
+      "A long empty office corridor at night with rows of vacant glowing desks and empty chairs, cool cyan light, metaphor for missing entry-level jobs",
+      "A single glowing door slightly ajar at the top of a tall dark staircase whose lowest steps are missing, metaphor for the first step of a career disappearing",
+      "Rows of small glowing cubes falling like dominoes across a dark surface, each knocking the next, metaphor for a ripple effect through the economy",
+      "A translucent bar chart made of light with the bars shrinking downward, floating in a dark space with soft purple glow, metaphor for a falling economic output",
+      "A large glowing question mark made of circuit lines hovering over a dark empty office, metaphor for an unproven cause"
+    ]
+  },
+  "sources": [
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"},
+    {"name": "Quartz", "url": "https://qz.com/ai-entry-level-job-losses-us-economy-implan-121026"}
+  ],
+  "hashtags": ["شغل_اول", "بازار_کار", "اقتصاد_آمریکا", "آینده_کار", "هوش_مصنوعی"]
+}
