@@ -1169,5 +1169,28 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-10-ai-entry-level-jobs-cost-us-economy",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-10",
+    "format": "news",
+    "story_key": "implan-ai-entry-level-hiring-gdp-cost",
+    "headline": "برآورد تازه: کمبود شغل اول جوان‌ها سالی ۱۱ میلیارد دلار به اقتصاد آمریکا ضرر می‌زند",
+    "items": [],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+      "https://qz.com/ai-entry-level-job-losses-us-economy-implan-121026"
+    ],
+    "posted_at": "2026-12-10T16:51:08+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-10-ai-entry-level-jobs-cost-us-economy.mp4",
+    "video_path": "posts/2026/12/2026-12-10-ai-entry-level-jobs-cost-us-economy.mp4",
+    "duration": 28.74,
+    "voice": false,
+    "music": "Decisions",
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-10T17:06:10+00:00"
   }
 ]
