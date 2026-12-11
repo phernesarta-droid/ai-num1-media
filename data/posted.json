@@ -1219,5 +1219,28 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-11-meta-muse-uae-korea-hong-kong",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-11",
+    "format": "news",
+    "story_key": "meta-muse-launch-uae-korea-hong-kong",
+    "headline": "ایجنت «میوز» متا به امارات، کره جنوبی و هنگ‌کنگ رسید",
+    "items": [],
+    "source_urls": [
+      "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/",
+      "https://www.koreatimes.co.kr/business/tech-science/20261210/metas-muse-enters-korea-as-ai-agent-race-heats-up",
+      "https://www.scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price"
+    ],
+    "posted_at": "2026-12-11T16:52:48+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-11-meta-muse-uae-korea-hong-kong.mp4",
+    "video_path": "posts/2026/12/2026-12-11-meta-muse-uae-korea-hong-kong.mp4",
+    "duration": 29.5,
+    "voice": false,
+    "music": "Dentaneosuchus Hunt",
+    "webhook_status": 200
   }
 ]
