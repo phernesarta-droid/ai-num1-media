@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-11-meta-muse-uae-korea-hong-kong",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "meta-muse-launch-uae-korea-hong-kong",
+  "date": "2026-12-11",
+  "tag": "ایجنت",
+  "headline": "ایجنت «میوز» متا به امارات، کره جنوبی و هنگ‌کنگ رسید",
+  "hook": "ایجنت هوش مصنوعی متا حالا به امارات رسیده و می‌تواند به اپ‌هایی مثل کریم و کارفور وصل شود و کارهای روزمره‌تان را انجام دهد.",
+  "summary": "متا روز ۱۰ دسامبر ایجنت شخصی «میوز» (Muse) را در امارات، کره جنوبی و هنگ‌کنگ عرضه کرد؛ دستیاری که به اپ‌ها و سایت‌های متصل وصل می‌شود و کارهای روزمره را انجام می‌دهد. کریم، کارفور و نون از شرکای آن در امارات‌اند و در هنگ‌کنگ، میوز در روز عرضه صدرنشین اپ‌های رایگان بهره‌وری آیفون شد. استفاده برای بیشتر کاربران رایگان است و برای استفادهٔ سنگین‌تر اشتراک پولی دارد. با این حال، یک خبرنگار SCMP دربارهٔ حریم خصوصی هشدار داد، چون میوز هنگام راه‌اندازی به یک حساب خصوصی اینستاگرام وصل شده بود.",
+  "keywords": ["متا", "ایجنت هوش مصنوعی", "امارات"],
+  "question": "حاضرید به یک ایجنت هوش مصنوعی اجازه بدهید از طرف شما خرید کند یا تاکسی بگیرد؟",
+  "reel": {
+    "hook": "ایجنت متا به امارات رسید",
+    "points": [
+      "در امارات به اپ‌هایی مثل کریم، کارفور و نون وصل می‌شود",
+      "در هنگ‌کنگ روز اول صدرنشین اپ‌های بهره‌وری آیفون شد",
+      "اما نگرانی حریم خصوصی: اتصال به حساب خصوصی اینستاگرام"
+    ],
+    "image_prompts": [
+      "A glowing futuristic desert city skyline at night with tall towers and soft cyan and violet lights, a small friendly orb of light floating above it, metaphor for a personal AI assistant arriving in a new region",
+      "A small friendly glowing orb of light connected by thin luminous lines to many floating rounded app tiles with simple icons of a car, a shopping cart and a calendar, no text, dark background",
+      "A single smartphone silhouette standing upright on a dark reflective surface with a bright golden trophy-like glow rising from its screen, no text, metaphor for topping the app chart",
+      "A translucent padlock of cyan light with a thin glowing thread pulling at it from a floating orb, dark moody background, metaphor for privacy concerns",
+      "A glowing world map made of tiny points of light in a dark space, with three bright spots pulsing, no text or labels, metaphor for a product expanding to new countries"
+    ]
+  },
+  "sources": [
+    {"name": "The National", "url": "https://www.thenationalnews.com/future/technology/2026/12/10/meta-launches-muse-personal-ai-agent-in-the-uae/"},
+    {"name": "Korea Times", "url": "https://www.koreatimes.co.kr/business/tech-science/20261210/metas-muse-enters-korea-as-ai-agent-race-heats-up"},
+    {"name": "SCMP", "url": "https://www.scmp.com/tech/big-tech/article/3377622/day-metas-muse-personal-ai-agent-has-promise-privacy-price"}
+  ],
+  "hashtags": ["متا", "ایجنت_هوش_مصنوعی", "امارات", "دبی", "هوش_مصنوعی"]
+}
