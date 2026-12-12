@@ -1243,5 +1243,32 @@
     "music": "Dentaneosuchus Hunt",
     "webhook_status": 200,
     "video_removed_at": "2026-12-11T17:07:50+00:00"
+  },
+  {
+    "id": "2026-12-12-openai-gpt-6-3-astra",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-12",
+    "format": "news",
+    "story_key": "openai-gpt-6-3-astra-launch",
+    "headline": "اوپن‌ای‌آی مدل جی‌پی‌تی ۶٫۳ آسترا را با درک صدا و ویدیو و «حالت پایدار» معرفی کرد",
+    "items": [],
+    "source_urls": [
+      "https://community.openai.com/t/introducing-gpt-6-3-astra-with-stronger-coding-native-audio-and-video-understanding-and-persistent-mode/1429732",
+      "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/"
+    ],
+    "posted_at": "2026-12-12T05:48:33+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-12-openai-gpt-6-3-astra-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-12-openai-gpt-6-3-astra-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-12-openai-gpt-6-3-astra-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-12-openai-gpt-6-3-astra-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-12-openai-gpt-6-3-astra-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-12-openai-gpt-6-3-astra-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
