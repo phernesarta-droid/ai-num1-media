@@ -1270,5 +1270,29 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-12-trump-memo-ai-cyber-defense",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-12",
+    "format": "news",
+    "story_key": "trump-nspm-19-ai-federal-cyber-defense",
+    "headline": "دستور ترامپ: نهادهای فدرال آمریکا با هوش مصنوعی به جنگ حملات سایبری بروند",
+    "items": [],
+    "source_urls": [
+      "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+      "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense",
+      "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks",
+      "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"
+    ],
+    "posted_at": "2026-12-12T16:52:58+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-12-trump-memo-ai-cyber-defense.mp4",
+    "video_path": "posts/2026/12/2026-12-12-trump-memo-ai-cyber-defense.mp4",
+    "duration": 29.92,
+    "voice": false,
+    "music": "Blue Feather",
+    "webhook_status": 200
   }
 ]
