@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-12-trump-memo-ai-cyber-defense",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "trump-nspm-19-ai-federal-cyber-defense",
+  "date": "2026-12-12",
+  "tag": "امنیت",
+  "headline": "دستور ترامپ: نهادهای فدرال آمریکا با هوش مصنوعی به جنگ حملات سایبری بروند",
+  "hook": "ترامپ به نهادهای فدرال آمریکا دستور داده با هوش مصنوعی دنبال حفره‌های امنیتی بگردند؛ پاسخی به موجی از حمله‌های سایبری به نهادهای دولتی.",
+  "summary": "دونالد ترامپ روز ۱۱ دسامبر یک یادداشت امنیت ملی دربارهٔ امنیت سایبری امضا کرد که از نهادهای غیرنظامی دولت فدرال می‌خواهد با مدل‌های پیشرفتهٔ هوش مصنوعی حفره‌های امنیتی را پیدا کنند. طبق این دستور، نهادها ۳۰ روز فرصت دارند سامانه‌های متصل به اینترنت خود را فهرست کنند و ۹۰ روز برای ارزیابی خطر آن‌ها. این یادداشت پس از گزارش‌هایی از نفوذ به دست‌کم ۹ نهاد دولتی در یک ماه گذشته منتشر شد، اما به گفتهٔ رسانهٔ Federal News Network روشن نکرده هزینهٔ این ارتقاها از کجا تأمین می‌شود.",
+  "keywords": ["امنیت سایبری", "هوش مصنوعی", "ترامپ"],
+  "question": "به نظر شما هوش مصنوعی در امنیت سایبری بیشتر به مدافعان کمک می‌کند یا به هکرها؟",
+  "reel": {
+    "hook": "دستور ترامپ: دفاع سایبری با هوش مصنوعی",
+    "points": [
+      "پس از گزارش نفوذ به دست‌کم ۹ نهاد دولتی در یک ماه گذشته",
+      "نهادها باید با هوش مصنوعی دنبال حفره‌های امنیتی بگردند",
+      "۳۰ روز برای فهرست سامانه‌های آنلاین، ۹۰ روز برای ارزیابی خطر"
+    ],
+    "image_prompts": [
+      "A massive glowing digital shield made of hexagonal cyan light protecting a dark network of servers, red sparks of attacks bouncing off it, dark background, metaphor for national cyber defense",
+      "Rows of dark server racks in a vast hall with a few blinking red warning lights among calm blue lights, moody cinematic lighting, metaphor for government systems under cyberattack",
+      "A glowing magnifying lens of cyan light scanning a dark wall of circuit patterns, revealing small cracks that glow orange, metaphor for AI hunting security vulnerabilities",
+      "A translucent checklist board made of light floating in a dark room with glowing check marks appearing one by one, no text or letters, metaphor for deadlines and inventories",
+      "A large glowing hourglass of cyan light next to a shield in a dark space, sand flowing steadily, metaphor for a race against time in cybersecurity"
+    ]
+  },
+  "sources": [
+    {"name": "White House", "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/"},
+    {"name": "Axios", "url": "https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-11/trump-signs-memo-to-boost-use-of-ai-to-protect-federal-networks"},
+    {"name": "Federal News Network", "url": "https://federalnewsnetwork.com/cybersecurity/2026/12/trump-directs-agencies-to-take-fast-action-on-cyber-gaps-in-response-to-ai-threats/"}
+  ],
+  "hashtags": ["امنیت_سایبری", "ترامپ", "هک", "آمریکا", "هوش_مصنوعی"]
+}
