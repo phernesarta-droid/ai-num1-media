@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-13-gemini-chrome-auto-skills",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "gemini-in-chrome-auto-apply-saved-skills",
+  "date": "2026-12-13",
+  "tag": "ابزار",
+  "headline": "جمنای در کروم حالا «مهارت‌های» ذخیره‌شدهٔ شما را خودش به کار می‌گیرد",
+  "hook": "جمنای در گوگل کروم حالا مهارت‌های ذخیره‌شدهٔ شما را بدون دستور اضافه، خودش و در زمان مناسب به کار می‌گیرد.",
+  "summary": "گوگل روز ۱۰ دسامبر اعلام کرد جمنای در کروم می‌تواند «مهارت‌ها» (Skills)، یعنی دستورهای ذخیره‌شدهٔ کاربر، را بر اساس صفحه‌ای که باز است و کاری که می‌خواهید انجام دهید، خودکار انتخاب و اجرا کند و دیگر لازم نیست آن‌ها را دستی صدا بزنید. مثلاً اگر مهارتی برای نوشتن به سبک خودتان ساخته باشید، دفعهٔ بعد که پیش‌نویس ایمیل بخواهید، جمنای خودش از آن استفاده می‌کند. حالا می‌شود مهارت‌ها را با گفت‌وگو با جمنای ساخت و فایل مرجع مثل راهنمای سبک به آن‌ها پیوست کرد؛ کارهای حساس همچنان به تأیید کاربر نیاز دارند و این قابلیت روی نسخهٔ دسکتاپ گوگل کروم عرضه می‌شود.",
+  "keywords": ["گوگل کروم", "جمنای", "مهارت‌ها"],
+  "question": "اگر یک مهارت هوش مصنوعی برای کارهای تکراری‌تان بسازید، اولین کاری که خودکار می‌کنید چیست؟",
+  "reel": {
+    "hook": "جمنای کروم مهارت‌هایتان را خودش اجرا می‌کند",
+    "points": [
+      "بر اساس صفحه و کار شما، مهارت مناسب را خودش انتخاب می‌کند",
+      "مثلاً مهارت نوشتن به سبک شما، خودکار برای پیش‌نویس ایمیل اجرا می‌شود",
+      "کارهای حساس همچنان به تأیید شما نیاز دارند"
+    ],
+    "image_prompts": [
+      "A sleek floating browser window made of glowing translucent glass in a dark space, small luminous cards orbiting it like saved tools, cyan and violet light, no text or letters, metaphor for AI skills inside a web browser",
+      "A glowing hand-drawn style path of light connecting a floating web page panel to one highlighted card among many cards, dark background, no text, metaphor for automatically choosing the right saved skill",
+      "A softly glowing envelope of light being drafted by a stream of tiny luminous particles flowing from a floating pen of light, dark background, no text, metaphor for an AI drafting an email in your style",
+      "A glowing checkmark button of cyan light waiting under a translucent protective dome, with a small amber pause glow beside it, dark background, no text, metaphor for approving sensitive actions",
+      "A desk at night with a glowing laptop showing only abstract colorful shapes, soft ambient cyan and violet light, cozy minimal workspace, no text, no logos, metaphor for a smarter desktop browser"
+    ]
+  },
+  "sources": [
+    {"name": "Google", "url": "https://support.google.com/chrome/answer/16988996"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/"},
+    {"name": "TechRepublic", "url": "https://www.techrepublic.com/article/news-gemini-chrome-automatic-skills-update/"}
+  ],
+  "hashtags": ["گوگل_کروم", "جمنای", "پرامپت", "بهره_وری", "هوش_مصنوعی"]
+}
