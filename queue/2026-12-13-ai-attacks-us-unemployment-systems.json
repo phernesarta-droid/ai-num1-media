@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-13-ai-attacks-us-unemployment-systems",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "ai-attacks-state-unemployment-systems-maryland-emergency",
+  "date": "2026-12-13",
+  "tag": "امنیت",
+  "headline": "حمله‌های سایبری با کمک هوش مصنوعی سامانه‌های بیمهٔ بیکاری دست‌کم ۱۷ ایالت آمریکا را هدف گرفت",
+  "cover_title": "حملهٔ هوش مصنوعی به سامانهٔ بیکاری دست‌کم ۱۷ ایالت آمریکا",
+  "hook": "حمله‌هایی که با کمک هوش مصنوعی انجام شده، سامانه‌های بیمهٔ بیکاری دست‌کم ۱۷ ایالت آمریکا را هدف گرفته و یک ایالت را به اعلام وضعیت اضطراری کشانده است.",
+  "summary": "به گزارش خبرگزاری آسوشیتدپرس به نقل از یک منبع آگاه، حمله‌هایی با کمک هوش مصنوعی در حدود شش روز سامانه‌های بیمهٔ بیکاری دست‌کم ۱۷ ایالت آمریکا را هدف گرفت و دست‌کم ۷ ایالت درگاه‌های خود را از دسترس خارج کردند. این منبع از جهش درخواست‌ها به نام افراد فوت‌شده و تغییرهای غیرعادی در ایمیل و اطلاعات بانکی متقاضیان خبر داده است. مریلند روز ۱۱ دسامبر اولین ایالتی شد که به‌خاطر این حمله‌ها وضعیت اضطراری اعلام کرد و وزارت کار آمریکا تحقیقات جنایی را آغاز کرده است؛ هنوز روشن نیست همهٔ این حمله‌ها به هم مرتبط باشند.",
+  "keywords": ["بیمهٔ بیکاری", "هوش مصنوعی", "وضعیت اضطراری"],
+  "question": "به نظر شما دولت‌ها برای مقابله با حمله‌های سایبری مبتنی بر هوش مصنوعی آماده‌اند؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "حمله به سامانه‌های بیمهٔ بیکاری",
+      "body": "به گزارش آسوشیتدپرس، حمله‌هایی با کمک هوش مصنوعی در حدود شش روز دست‌کم ۱۷ ایالت آمریکا را هدف گرفت و دست‌کم ۷ ایالت درگاه‌هایشان را از دسترس خارج کردند."
+    },
+    {
+      "kicker": "نشانه‌ها",
+      "title": "درخواست به نام افراد فوت‌شده",
+      "body": "منبع آسوشیتدپرس از جهش درخواست‌ها به نام افراد فوت‌شده و تغییرهای غیرعادی در ایمیل و اطلاعات بانکی متقاضیان خبر داده است."
+    },
+    {
+      "kicker": "مریلند",
+      "title": "اولین وضعیت اضطراری ایالتی",
+      "body": "فرماندار مریلند روز ۱۱ دسامبر وضعیت اضطراری اعلام کرد؛ این ایالت اولین ایالتی است که به‌خاطر این حمله‌ها چنین تصمیمی گرفته و درگاه بیکاری‌اش را از دسترس خارج کرده بود."
+    },
+    {
+      "kicker": "بعد چه؟",
+      "title": "تحقیقات جنایی و پرسش‌های بی‌پاسخ",
+      "body": "وزارت کار آمریکا تحقیقات جنایی را آغاز کرده است. هنوز معلوم نیست اطلاعات شخصی لو رفته یا نه و آیا همهٔ این حمله‌ها به هم مرتبط‌اند."
+    }
+  ],
+  "image_prompt": "A long row of glowing translucent portal windows of cyan light floating in a dark digital space, several of them flickering and going dark with red warning glows, a swirling storm of tiny red particles sweeping across them, no text or letters anywhere, minimalist conceptual metaphor for coordinated cyberattacks on public online services",
+  "sources": [
+    {"name": "AP (NBC Washington)", "url": "https://www.nbcwashington.com/news/national-international/ai-attacks-unemployment-systems-portals-offline/4194050/"},
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html"},
+    {"name": "Maryland Matters", "url": "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/"},
+    {"name": "Axios", "url": "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life"}
+  ],
+  "hashtags": ["امنیت_سایبری", "حمله_سایبری", "بیمه_بیکاری", "آمریکا", "هوش_مصنوعی"]
+}

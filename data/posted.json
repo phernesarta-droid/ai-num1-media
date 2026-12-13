@@ -1295,5 +1295,33 @@
     "music": "Blue Feather",
     "webhook_status": 200,
     "video_removed_at": "2026-12-12T17:07:59+00:00"
+  },
+  {
+    "id": "2026-12-13-ai-attacks-us-unemployment-systems",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-13",
+    "format": "news",
+    "story_key": "ai-attacks-state-unemployment-systems-maryland-emergency",
+    "headline": "حمله‌های سایبری با کمک هوش مصنوعی سامانه‌های بیمهٔ بیکاری دست‌کم ۱۷ ایالت آمریکا را هدف گرفت",
+    "items": [],
+    "source_urls": [
+      "https://www.nbcwashington.com/news/national-international/ai-attacks-unemployment-systems-portals-offline/4194050/",
+      "https://www.cnbc.com/2026/12/10/unemployment-cyberattacks-state-sites.html",
+      "https://marylandmatters.org/2026/12/11/moore-declares-state-of-emergency-following-ai-attack-on-unemployment-insurance-site/",
+      "https://www.axios.com/2026/12/12/ai-cyberattacks-daily-life"
+    ],
+    "posted_at": "2026-12-13T05:48:48+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-13-ai-attacks-us-unemployment-systems-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-13-ai-attacks-us-unemployment-systems-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-13-ai-attacks-us-unemployment-systems-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-13-ai-attacks-us-unemployment-systems-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-13-ai-attacks-us-unemployment-systems-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-13-ai-attacks-us-unemployment-systems-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
