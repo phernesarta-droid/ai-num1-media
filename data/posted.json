@@ -1323,5 +1323,28 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-13-gemini-chrome-auto-skills",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-13",
+    "format": "news",
+    "story_key": "gemini-in-chrome-auto-apply-saved-skills",
+    "headline": "جمنای در کروم حالا «مهارت‌های» ذخیره‌شدهٔ شما را خودش به کار می‌گیرد",
+    "items": [],
+    "source_urls": [
+      "https://support.google.com/chrome/answer/16988996",
+      "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "https://www.techrepublic.com/article/news-gemini-chrome-automatic-skills-update/"
+    ],
+    "posted_at": "2026-12-13T16:52:29+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-13-gemini-chrome-auto-skills.mp4",
+    "video_path": "posts/2026/12/2026-12-13-gemini-chrome-auto-skills.mp4",
+    "duration": 29.02,
+    "voice": false,
+    "music": "Decisions",
+    "webhook_status": 200
   }
 ]
