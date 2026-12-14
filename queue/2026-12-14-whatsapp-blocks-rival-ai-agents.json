@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-14-whatsapp-blocks-rival-ai-agents",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "whatsapp-blocks-third-party-ai-agents-instinct-cma",
+  "date": "2026-12-14",
+  "tag": "رقابت",
+  "headline": "واتساپ درِ ایجنت‌های هوش مصنوعی رقیب را می‌بندد و بریتانیا تحقیق رسمی دربارهٔ متا را آغاز کرده است",
+  "cover_title": "واتساپ درِ ایجنت‌های رقیب را بست؛ دستیارهای متا ماندند",
+  "hook": "از امروز ایجنت هوش مصنوعی «اینستینکت» در بیشتر کشورها از واتساپ حذف می‌شود، اما دستیارهای خود متا سر جایشان می‌مانند.",
+  "summary": "ایجنت هوش مصنوعی «اینستینکت» (Instinct) از ۱۴ دسامبر در بیشتر کشورها از واتساپ حذف می‌شود؛ متا می‌گوید هیچ دستیار هوش مصنوعی همه‌منظوره‌ای اجازهٔ استفاده از رابط تجاری واتساپ را ندارد، در حالی که متا ای‌آی و ایجنت «میوز» متا همچنان در دسترس‌اند. نهاد رقابت بریتانیا روز ۹ دسامبر تحقیقی رسمی را آغاز کرد تا بررسی کند آیا متا از موقعیت مسلط خود سوءاستفاده کرده است و تأکید کرده هنوز تخلفی ثابت نشده است. به‌دلیل دخالت ناظران، اینستینکت در اروپا، برزیل و ترکیه در واتساپ می‌ماند و حالا اپ مستقل خودش را هم دارد.",
+  "keywords": [
+    "واتساپ",
+    "متا",
+    "دستیار هوش مصنوعی"
+  ],
+  "question": "به نظر شما متا حق دارد فقط دستیار هوش مصنوعی خودش را در واتساپ نگه دارد؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "حذف ایجنت رقیب از واتساپ",
+      "body": "ایجنت هوش مصنوعی «اینستینکت» از ۱۴ دسامبر در بیشتر کشورها از واتساپ حذف می‌شود. متا می‌گوید دستیارهای همه‌منظورهٔ هوش مصنوعی اجازهٔ استفاده از رابط تجاری واتساپ را ندارند."
+    },
+    {
+      "kicker": "استثنا کجاست؟",
+      "title": "دستیارهای خود متا ماندنی‌اند",
+      "body": "متا ای‌آی و ایجنت «میوز» متا همچنان داخل واتساپ در دسترس‌اند؛ همین تفاوت نگرانی نهادهای ناظر بر رقابت را برانگیخته است."
+    },
+    {
+      "kicker": "واکنش ناظران",
+      "title": "بریتانیا تحقیق رسمی را آغاز کرد",
+      "body": "نهاد رقابت بریتانیا روز ۹ دسامبر بررسی را آغاز کرد که آیا متا از موقعیت مسلط خود سوءاستفاده کرده است؛ این نهاد تأکید کرده هنوز تخلفی ثابت نشده است."
+    },
+    {
+      "kicker": "بعد چه؟",
+      "title": "اروپا، برزیل و ترکیه مستثنا هستند",
+      "body": "به‌دلیل دخالت ناظران، اینستینکت در اروپا، برزیل و ترکیه در واتساپ می‌ماند. این ایجنت حالا اپ مستقل خودش را دارد و در تلگرام و سیگنال هم در دسترس است."
+    }
+  ],
+  "image_prompt": "A tall glowing glass gate of cyan light in a dark minimal hall, several small rounded robot-like assistants made of soft colorful light waiting outside the closed gate, one small assistant standing inside behind it, no circles or rings, no text, no letters, no logos, minimalist conceptual metaphor for a platform blocking rival AI assistants",
+  "sources": [
+    {
+      "name": "GOV.UK (CMA)",
+      "url": "https://www.gov.uk/government/news/cma-launches-investigation-into-meta-preventing-rival-ai-agents-being-used-via-whatsapp"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
+    },
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/"
+    },
+    {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-09/meta-investigated-over-curbs-on-ai-rivals-whatsapp-access"
+    }
+  ],
+  "hashtags": [
+    "واتساپ",
+    "متا",
+    "ایجنت_هوش_مصنوعی",
+    "ضد_انحصار",
+    "هوش_مصنوعی"
+  ]
+}
