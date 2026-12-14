@@ -1375,5 +1375,29 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-14-deepseek-flash-nvidia-huawei-chips",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-14",
+    "format": "news",
+    "story_key": "deepseek-v4-1-flash-1214-nvidia-huawei-training",
+    "headline": "دیپ‌سیک مدل تازه‌ای معرفی کرد که با تراشه‌های انویدیا و هواوی آموزش دیده است",
+    "items": [],
+    "source_urls": [
+      "https://api-docs.deepseek.com/updates/",
+      "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips",
+      "https://qz.com/deepseek-flash-model-nvidia-huawei-chips-121426"
+    ],
+    "posted_at": "2026-12-14T16:51:24+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-14-deepseek-flash-nvidia-huawei-chips.mp4",
+    "video_path": "posts/2026/12/2026-12-14-deepseek-flash-nvidia-huawei-chips.mp4",
+    "duration": 29.62,
+    "voice": false,
+    "music": "Dentaneosuchus Hunt",
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-14T17:06:26+00:00"
   }
 ]

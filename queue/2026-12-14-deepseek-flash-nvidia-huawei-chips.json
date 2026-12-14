@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-14-deepseek-flash-nvidia-huawei-chips",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "deepseek-v4-1-flash-1214-nvidia-huawei-training",
+  "date": "2026-12-14",
+  "tag": "مدل جدید",
+  "headline": "دیپ‌سیک مدل تازه‌ای معرفی کرد که با تراشه‌های انویدیا و هواوی آموزش دیده است",
+  "hook": "دیپ‌سیک می‌گوید مدل جدیدش را هم با تراشه‌های انویدیا و هم با تراشه‌های هواوی آموزش داده است.",
+  "summary": "دیپ‌سیک روز ۱۴ دسامبر نسخهٔ تازهٔ مدل V4.1 Flash را منتشر کرد و گفت آن را به‌طور مشترک روی پردازنده‌های انویدیا و تراشه‌های Ascend 950DT هواوی آموزش داده است. این مدل متن‌باز با مجوز MIT روی وب، اپ و رابط برنامه‌نویسی دیپ‌سیک در دسترس است و به گفتهٔ این شرکت عملکردی هم‌تراز مدل‌های متن‌باز چند برابر بزرگ‌تر دارد، هرچند هنوز از بهترین مدل‌های اختصاصی عقب است. دیپ‌سیک نگفته سهم هر تراشه در آموزش چقدر بوده یا از کدام نسل تراشه‌های انویدیا استفاده کرده است.",
+  "keywords": [
+    "دیپ‌سیک",
+    "هواوی",
+    "مدل متن‌باز"
+  ],
+  "question": "به نظر شما چین می‌تواند بدون تراشه‌های آمریکایی به رقابت در هوش مصنوعی ادامه دهد؟",
+  "reel": {
+    "hook": "دیپ‌سیک: آموزش با تراشهٔ انویدیا و هواوی",
+    "points": [
+      "مدل تازهٔ فلش دیپ‌سیک روی وب، اپ و ای‌پی‌آی در دسترس است",
+      "به گفتهٔ دیپ‌سیک، هم‌تراز مدل‌های متن‌باز چند برابر بزرگ‌تر است",
+      "سهم هر تراشه و نسل تراشهٔ انویدیا اعلام نشده است"
+    ],
+    "image_prompts": [
+      "Two different glowing computer chips side by side on a dark circuit board, one emitting green light and one emitting red light, their light streams merging into a single bright cyan beam in the middle, no text, no logos, metaphor for training one AI model on two kinds of chips",
+      "A sleek translucent crystal brain shape made of light floating above a dark circuit landscape, fast streaks of light rushing past it, no text, metaphor for a fast lightweight AI model",
+      "A small glowing cube outshining several much larger dim cubes in a dark space, cyan light, no text, metaphor for a small model matching much bigger ones",
+      "A large dark circuit board split in two halves glowing in different colors with a translucent question mark of light floating above the seam, no text, no logos, metaphor for an undisclosed split between chip types",
+      "A glowing open padlock made of cyan light floating over a dark grid of code-like abstract lines without readable characters, no text, metaphor for an open-source AI model"
+    ]
+  },
+  "sources": [
+    {
+      "name": "DeepSeek",
+      "url": "https://api-docs.deepseek.com/updates/"
+    },
+    {
+      "name": "SCMP",
+      "url": "https://www.scmp.com/tech/big-tech/article/3378051/deepseek-reveals-new-ai-model-trained-both-huawei-and-nvidia-chips"
+    },
+    {
+      "name": "Quartz",
+      "url": "https://qz.com/deepseek-flash-model-nvidia-huawei-chips-121426"
+    }
+  ],
+  "hashtags": [
+    "دیپ_سیک",
+    "هواوی",
+    "انویدیا",
+    "هوش_مصنوعی_چین",
+    "هوش_مصنوعی"
+  ]
+}
