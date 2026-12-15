@@ -1427,5 +1427,29 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-15-openai-skydive-voice-computer-use",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-15",
+    "format": "news",
+    "story_key": "openai-skydive-voice-computer-use-launch",
+    "headline": "اوپن‌ای‌آی «اسکای‌دایو» را معرفی کرد: کنترل کامپیوتر با صدا",
+    "items": [],
+    "source_urls": [
+      "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315",
+      "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed"
+    ],
+    "posted_at": "2026-12-15T16:50:48+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-15-openai-skydive-voice-computer-use.mp4",
+    "video_path": "posts/2026/12/2026-12-15-openai-skydive-voice-computer-use.mp4",
+    "duration": 29.0,
+    "voice": false,
+    "music": "Blue Feather",
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-15T17:05:50+00:00"
   }
 ]

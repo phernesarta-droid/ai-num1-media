@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-15-openai-skydive-voice-computer-use",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "openai-skydive-voice-computer-use-launch",
+  "date": "2026-12-15",
+  "tag": "ابزار",
+  "headline": "اوپن‌ای‌آی «اسکای‌دایو» را معرفی کرد: کنترل کامپیوتر با صدا",
+  "hook": "اوپن‌ای‌آی قابلیتی معرفی کرده که با آن فقط با حرف‌زدن می‌توانید کارهای کامپیوترتان را به چت‌جی‌پی‌تی بسپارید.",
+  "summary": "اوپن‌ای‌آی روز ۱۴ دسامبر «اسکای‌دایو» (Skydive) را معرفی کرد؛ قابلیتی در اپ دسکتاپ چت‌جی‌پی‌تی که کنترل کامپیوتر را با صدا یا تایپ ممکن می‌کند. این قابلیت تصویر زندهٔ صفحه و صدای میکروفون را هم‌زمان پردازش می‌کند و به گفتهٔ اوپن‌ای‌آی چند برابر سریع‌تر از ابزار قبلی این شرکت برای کار با کامپیوتر است. اسکای‌دایو فعلاً روی مک و برای مشترکان طرح پرو (به‌جز اروپا، بریتانیا و سوئیس) و مشتریان تجاری عرضه می‌شود، نسخهٔ ویندوز در راه است و اوپن‌ای‌آی می‌گوید تصاویر صفحه و صداهای ضبط‌شده را نگه نمی‌دارد.",
+  "keywords": ["اوپن‌ای‌آی", "چت‌جی‌پی‌تی", "کنترل کامپیوتر"],
+  "question": "حاضرید کنترل کامپیوترتان را با صدا به یک هوش مصنوعی بسپارید؟",
+  "reel": {
+    "hook": "کامپیوترتان را فقط با صدا کنترل کنید",
+    "points": [
+      "چت‌جی‌پی‌تی صفحهٔ شما را زنده می‌بیند و با صدایتان کار می‌کند",
+      "فعلاً روی مک و برای مشترکان پرو؛ نسخهٔ ویندوز در راه است",
+      "اوپن‌ای‌آی: تصویر صفحه و صدای میکروفون نگه داشته نمی‌شود"
+    ],
+    "image_prompts": [
+      "A sleek generic laptop on a dark desk at night with soft cyan sound waves of light flowing from the air into its glowing screen, the screen showing only abstract colorful shapes, no text, no logos, metaphor for controlling a computer by voice",
+      "A glowing translucent eye shape made of cyan light hovering in front of an abstract computer screen of floating colorful panels, dark background, no text, no logos, metaphor for an AI watching the screen live",
+      "A streak of light diving fast through layers of floating translucent window panels in a dark space, motion blur, no text, metaphor for a fast AI skydiving through computer tasks",
+      "A glowing microphone shape made of light next to a dissolving film strip of light particles fading away, dark background, no text, no logos, metaphor for recordings not being kept",
+      "A cozy dark workspace with a generic laptop and soft violet ambient light, abstract floating icons of light rising from the screen, no text, no logos, metaphor for a desktop AI assistant"
+    ]
+  },
+  "sources": [
+    {"name": "OpenAI", "url": "https://community.openai.com/t/meet-skydive-use-your-computer-at-the-speed-of-thought/1431315"},
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-14/openai-s-skydive-will-let-users-control-computers-by-voice-at-human-speed"}
+  ],
+  "hashtags": ["اوپن_ای_آی", "چت_جی_پی_تی", "ایجنت_هوش_مصنوعی", "دستیار_صوتی", "هوش_مصنوعی"]
+}
