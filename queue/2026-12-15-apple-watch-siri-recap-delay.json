@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-15-apple-watch-siri-recap-delay",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "apple-delays-siri-recap-live-rewind-apple-watch-privacy",
+  "date": "2026-12-15",
+  "tag": "حریم خصوصی",
+  "headline": "اپل قابلیت‌های شنیداری هوش مصنوعی اپل واچ را پس از انتقادها دربارهٔ حریم خصوصی به تعویق انداخت",
+  "cover_title": "اپل قابلیت «شنیدن» اپل واچ را به‌خاطر حریم خصوصی عقب انداخت",
+  "hook": "اپل دو قابلیت هوش مصنوعی اپل واچ را که گفت‌وگوهای اطرافتان را می‌شنید، پس از انتقادها دربارهٔ حریم خصوصی فعلاً عقب انداخت.",
+  "summary": "اپل اعلام کرد عرضهٔ عمومی دو قابلیت هوش مصنوعی «سیری ریکپ» (Siri Recap) و «لایو ریوایند» (Live Rewind) را برای اپل واچ سری ۱۲ و اولترا ۴ به تعویق می‌اندازد تا بازخوردها را بررسی کند. لایو ریوایند متن ۱۵ ثانیهٔ آخر صحبت‌ها را نشان می‌دهد و سیری ریکپ در طول روز از گفت‌وگوها خلاصه می‌سازد. رسانهٔ 404 Media نشان داده بود این قابلیت‌ها گفت‌وگوی غریبه‌ها را بدون اطلاع و رضایتشان ثبت می‌کنند و همین نگرانی‌های حریم خصوصی را بالا برد. این قابلیت‌ها در نسخه‌های آزمایشی می‌مانند و اپل می‌گوید هنگام عرضه کاملاً اختیاری خواهند بود.",
+  "keywords": ["اپل", "اپل واچ", "حریم خصوصی"],
+  "question": "حاضرید ساعت هوشمندتان گفت‌وگوهای روزانه‌تان را بشنود و خلاصه کند؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "اپل دو قابلیت شنیداری را عقب انداخت",
+      "body": "اپل اعلام کرد عرضهٔ عمومی دو قابلیت هوش مصنوعی «سیری ریکپ» و «لایو ریوایند» را برای اپل واچ‌های جدید به تعویق می‌اندازد تا بازخوردها را بررسی و آن‌ها را اصلاح کند."
+    },
+    {
+      "kicker": "این قابلیت‌ها چه می‌کنند؟",
+      "title": "ساعتی که گفت‌وگوها را می‌شنود",
+      "body": "لایو ریوایند با دو بار فشار دادن دکمه، متن ۱۵ ثانیهٔ آخر صحبت‌ها را نشان می‌دهد و سیری ریکپ در طول روز از گفت‌وگوهای شما خلاصه می‌سازد."
+    },
+    {
+      "kicker": "چرا جنجالی شد؟",
+      "title": "ثبت صحبت دیگران بی‌خبر از آن‌ها",
+      "body": "رسانهٔ «۴۰۴ مدیا» نشان داد این قابلیت‌ها گفت‌وگوی غریبه‌ها را بدون اطلاع و رضایتشان ثبت می‌کنند؛ لایو ریوایند صدای هشدار دارد، اما سیری ریکپ چنین هشداری ندارد."
+    },
+    {
+      "kicker": "بعد چه؟",
+      "title": "فعلاً فقط در نسخهٔ آزمایشی",
+      "body": "این قابلیت‌ها در نسخه‌های آزمایشی توسعه‌دهندگان و عمومی می‌مانند. اپل زمان تازه‌ای اعلام نکرده و می‌گوید هنگام عرضه، کاملاً اختیاری خواهند بود."
+    }
+  ],
+  "image_prompt": "An abstract minimalist smartwatch shape made of glowing translucent glass resting on a dark surface, soft sound waves of cyan light rising from it and fading behind a sheer translucent curtain of violet light, no text, no letters, no logos, no brand design, conceptual metaphor for a wearable device listening to conversations and privacy",
+  "sources": [
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"},
+    {"name": "Engadget", "url": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/"},
+    {"name": "MacRumors", "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/"},
+    {"name": "Apple", "url": "https://support.apple.com/en-us/148354"}
+  ],
+  "hashtags": ["اپل", "اپل_واچ", "حریم_خصوصی", "سیری", "هوش_مصنوعی"]
+}
