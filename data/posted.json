@@ -1399,5 +1399,33 @@
     "music": "Dentaneosuchus Hunt",
     "webhook_status": 200,
     "video_removed_at": "2026-12-14T17:06:26+00:00"
+  },
+  {
+    "id": "2026-12-15-apple-watch-siri-recap-delay",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-15",
+    "format": "news",
+    "story_key": "apple-delays-siri-recap-live-rewind-apple-watch-privacy",
+    "headline": "اپل قابلیت‌های شنیداری هوش مصنوعی اپل واچ را پس از انتقادها دربارهٔ حریم خصوصی به تعویق انداخت",
+    "items": [],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+      "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+      "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/",
+      "https://support.apple.com/en-us/148354"
+    ],
+    "posted_at": "2026-12-15T05:48:19+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-15-apple-watch-siri-recap-delay-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-15-apple-watch-siri-recap-delay-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-15-apple-watch-siri-recap-delay-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-15-apple-watch-siri-recap-delay-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-15-apple-watch-siri-recap-delay-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-15-apple-watch-siri-recap-delay-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
