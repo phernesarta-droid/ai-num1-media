@@ -1,0 +1,34 @@
+{
+  "id": "2026-12-16-ai-agent-earns-college-degree",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "newlane-ai-agent-college-degree-walz",
+  "date": "2026-12-16",
+  "tag": "آموزش",
+  "headline": "یک ایجنت هوش مصنوعی به‌جای دانشجو مدرک دانشگاهی گرفت",
+  "hook": "یک مهندس نرم‌افزار می‌گوید بدون درس‌خواندن و فقط با یک ایجنت هوش مصنوعی مدرک دانشگاهی گرفته است.",
+  "summary": "ریلی والز (Riley Walz)، مهندس نرم‌افزار در سان‌فرانسیسکو، در یادداشتی در نیویورک تایمز نوشت که در یک دورهٔ کاردانی آنلاین در دانشگاه نیولین (Newlane) در ایالت یوتا ثبت‌نام کرد و همهٔ تکالیف و امتحان‌ها را به یک ایجنت هوش مصنوعی سپرد. به گفتهٔ خودش، در تماس‌های تصویری پایان هر درس هم فقط جواب‌هایی را که ایجنت روی صفحه می‌نوشت بلند می‌خواند و در سپتامبر مدرکش را گرفت. بن بلر، رئیس دانشگاه، گفته این کار خلاف قواعد صداقت علمی است و شورای آموزشی دانشگاه آن را بررسی می‌کند؛ ماجرایی که دوباره پرسش تقلب با هوش مصنوعی در آموزش آنلاین را پیش کشیده است.",
+  "keywords": ["ایجنت هوش مصنوعی", "مدرک دانشگاهی", "تقلب", "آموزش آنلاین"],
+  "question": "به نظر شما دانشگاه باید این مدرک را باطل کند؟",
+  "reel": {
+    "hook": "یک ایجنت هوش مصنوعی مدرک دانشگاهی گرفت",
+    "points": [
+      "ایجنت همهٔ تکالیف و امتحان‌های آنلاین را به‌جای دانشجو انجام داد",
+      "در تماس تصویری با استاد، دانشجو فقط جواب‌های هوش مصنوعی را بلند می‌خواند",
+      "رئیس دانشگاه: شورای آموزشی این ماجرا را بررسی می‌کند"
+    ],
+    "image_prompts": [
+      "A graduation cap made of glowing cyan circuit lines resting on a generic laptop keyboard in a dark room, soft violet light, no people, no text, no logos, metaphor for an AI earning a college degree",
+      "An empty desk at night with a generic laptop whose screen shows abstract floating document panels filling themselves with light, no people, no text, no logos, metaphor for an AI doing homework alone",
+      "A rolled diploma tied with a ribbon of glowing light floating above a dark desk, particles of digital light around it, no people, no text, no logos",
+      "A dark video call window of light with an empty chair in front of it and glowing speech bubbles of light rising from a generic laptop, no faces, no people, no text, no logos, metaphor for reading AI answers aloud",
+      "A glowing balance scale of light weighing a graduation cap against a small circuit chip, dark background, no text, no logos, metaphor for academic integrity under review"
+    ]
+  },
+  "sources": [
+    {"name": "Quartz", "url": "https://qz.com/newlane-university-review-degree-ai-agent-software-engineer-121526"},
+    {"name": "Futurism", "url": "https://futurism.com/future-society/man-graduates-degrees-ai-agent"}
+  ],
+  "hashtags": ["ایجنت_هوش_مصنوعی", "آموزش_آنلاین", "تقلب_علمی", "دانشگاه", "هوش_مصنوعی"]
+}
