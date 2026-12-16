@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-16-trump-xi-g20-ai-guardrails",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "trump-xi-g20-miami-ai-guardrails-dinner",
+  "date": "2026-12-16",
+  "tag": "سیاست",
+  "headline": "قواعد ایمنی هوش مصنوعی در صدر شام ترامپ و شی پس از نشست گروه ۲۰؛ هنوز توافقی اعلام نشده",
+  "cover_title": "هوش مصنوعی روی میز شام ترامپ و شی؛ اما هنوز توافقی نیست",
+  "hook": "ترامپ قواعد ایمنی هوش مصنوعی را «شاید مهم‌ترین موضوع» خواند، اما پس از شام با شی جین‌پینگ هنوز توافقی اعلام نشده است.",
+  "summary": "دونالد ترامپ و شی جین‌پینگ پس از پایان نشست گروه ۲۰ در میامی حدود دو ساعت و نیم شام خصوصی خوردند و قواعد ایمنی هوش مصنوعی در صدر دستور کار بود. ترامپ گفت سیاست آمریکا در این زمینه به رفتار چین بستگی دارد و هر تلاشی برای نظارت جهانی بر هوش مصنوعی را رد کرد؛ شی هم گفت چین آماده است مانند سازوکاری که با آمریکا دارد، با کشورهای دیگر دربارهٔ هوش مصنوعی گفت‌وگو کند. تا این لحظه هیچ چارچوب مشترک رسمی اعلام نشده و گزارش رسمی خبرگزاری شین‌هوا از این شام به هوش مصنوعی اشاره نکرده است.",
+  "keywords": ["ایمنی هوش مصنوعی", "ترامپ", "گروه ۲۰"],
+  "question": "به نظر شما آمریکا و چین می‌توانند روی قواعد مشترک برای هوش مصنوعی توافق کنند؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "هوش مصنوعی در صدر دیدار ترامپ و شی",
+      "body": "ترامپ و شی جین‌پینگ پس از پایان نشست گروه ۲۰ در میامی حدود دو ساعت و نیم شام خصوصی خوردند و قواعد ایمنی هوش مصنوعی در صدر دستور کار بود."
+    },
+    {
+      "kicker": "موضع ترامپ",
+      "title": "فقط اگر چین هم بپذیرد",
+      "body": "ترامپ این موضوع را «شاید مهم‌ترین موضوع» خواند، اما گفت سیاست آمریکا به رفتار چین بستگی دارد و هر تلاشی برای نظارت جهانی بر هوش مصنوعی را رد کرد."
+    },
+    {
+      "kicker": "موضع شی",
+      "title": "پیشنهاد گفت‌وگو با کشورهای دیگر",
+      "body": "شی گفت چین آماده است مانند سازوکاری که با آمریکا دارد، با کشورهای دیگر هم دربارهٔ هوش مصنوعی گفت‌وگو کند و اعضای گروه ۲۰ را به همکاری دعوت کرد."
+    },
+    {
+      "kicker": "نتیجه؟",
+      "title": "هنوز توافق رسمی در کار نیست",
+      "body": "هیچ چارچوب مشترک رسمی اعلام نشده و گزارش رسمی چین از این شام به هوش مصنوعی اشاره نکرد؛ محور آن تایوان و صادرات تراشه بود."
+    }
+  ],
+  "image_prompt": "Two empty elegant chairs facing each other across a long dark dinner table at night, a single glowing translucent cube of cyan circuit light floating above the center of the table, soft warm candlelight, no people, no flags, no text, no logos, cinematic minimalist metaphor for world leaders discussing artificial intelligence rules",
+  "sources": [
+    {"name": "SCMP", "url": "https://www.scmp.com/news/china/diplomacy/article/3378238/ai-table-trump-and-xi-sit-down-private-dinner-g20-ends"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-16/china-s-xi-finds-opening-among-us-allies-in-strategy-to-shape-ai-rules"},
+    {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade"},
+    {"name": "ABC News (AU)", "url": "https://www.abc.net.au/news/2026-12-16/ai-guardrails-trump-xi-albanese-g20/107504860"}
+  ],
+  "hashtags": ["ایمنی_هوش_مصنوعی", "ترامپ", "چین", "گروه_بیست", "هوش_مصنوعی"]
+}
