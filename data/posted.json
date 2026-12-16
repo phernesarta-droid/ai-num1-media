@@ -1479,5 +1479,27 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-16-ai-agent-earns-college-degree",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-16",
+    "format": "news",
+    "story_key": "newlane-ai-agent-college-degree-walz",
+    "headline": "یک ایجنت هوش مصنوعی به‌جای دانشجو مدرک دانشگاهی گرفت",
+    "items": [],
+    "source_urls": [
+      "https://qz.com/newlane-university-review-degree-ai-agent-software-engineer-121526",
+      "https://futurism.com/future-society/man-graduates-degrees-ai-agent"
+    ],
+    "posted_at": "2026-12-16T16:51:34+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-16-ai-agent-earns-college-degree.mp4",
+    "video_path": "posts/2026/12/2026-12-16-ai-agent-earns-college-degree.mp4",
+    "duration": 29.0,
+    "voice": false,
+    "music": "Decisions",
+    "webhook_status": 200
   }
 ]
