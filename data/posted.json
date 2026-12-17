@@ -1502,5 +1502,33 @@
     "music": "Decisions",
     "webhook_status": 200,
     "video_removed_at": "2026-12-16T17:06:36+00:00"
+  },
+  {
+    "id": "2026-12-17-adobe-generative-ai-off-switch",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-17",
+    "format": "news",
+    "story_key": "adobe-photoshop-lightroom-generative-ai-toggle",
+    "headline": "ادوبی دکمهٔ خاموش‌کردن هوش مصنوعی مولد را به فتوشاپ و لایت‌روم آورد",
+    "items": [],
+    "source_urls": [
+      "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud",
+      "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "https://www.dpreview.com/news/adobe-photoshop-lightroom-generative-ai-toggle/",
+      "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/"
+    ],
+    "posted_at": "2026-12-17T05:48:28+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-17-adobe-generative-ai-off-switch-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-17-adobe-generative-ai-off-switch-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-17-adobe-generative-ai-off-switch-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-17-adobe-generative-ai-off-switch-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-17-adobe-generative-ai-off-switch-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-17-adobe-generative-ai-off-switch-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
