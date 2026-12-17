@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-17-adobe-generative-ai-off-switch",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "adobe-photoshop-lightroom-generative-ai-toggle",
+  "date": "2026-12-17",
+  "tag": "ابزار",
+  "headline": "ادوبی دکمهٔ خاموش‌کردن هوش مصنوعی مولد را به فتوشاپ و لایت‌روم آورد",
+  "cover_title": "حالا می‌توانید هوش مصنوعی مولد فتوشاپ را خاموش کنید",
+  "hook": "ادوبی بعد از اعتراض عکاسان، دکمه‌ای به فتوشاپ و لایت‌روم اضافه کرده که هوش مصنوعی مولد را با یک کلیک خاموش می‌کند.",
+  "summary": "ادوبی (Adobe) روز ۱۶ دسامبر تنظیم تازه‌ای به فتوشاپ ۲۸.۱، لایت‌روم کلاسیک ۱۶.۱ و لایت‌روم ۱۰.۱ اضافه کرد که با برداشتن تیک «Enable generative AI features» در تنظیمات، ابزارهای هوش مصنوعی مولد مثل پرکردن، گسترش و حذف مولد (Generative Fill / Expand / Remove) را غیرفعال می‌کند. ابزارهای هوشمندی که تصویر تازه نمی‌سازند، مثل انتخاب سوژه، همچنان کار می‌کنند. این تنظیم به‌طور پیش‌فرض روشن است، متادیتای هوش مصنوعی فایل‌های قبلی را پاک نمی‌کند و روی افزونه‌های شرکت‌های دیگر اثری ندارد. به گفتهٔ ادوبی، ایلاستریتور و این‌دیزاین در ژانویه و پریمیر و افترافکت در بهار همین گزینه را می‌گیرند؛ تصمیمی که پس از نگرانی عکاسان دربارهٔ اصالت تصاویر گرفته شد.",
+  "keywords": [
+    "هوش مصنوعی مولد",
+    "فتوشاپ",
+    "ادوبی",
+    "عکاسان"
+  ],
+  "question": "شما هوش مصنوعی مولد فتوشاپ را خاموش می‌کنید یا روشن نگه می‌دارید؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "دکمهٔ خاموش برای هوش مصنوعی مولد",
+      "body": "ادوبی در نسخه‌های تازهٔ فتوشاپ، لایت‌روم و لایت‌روم کلاسیک گزینه‌ای گذاشته که با یک تیک در تنظیمات، همهٔ ابزارهای هوش مصنوعی مولد را غیرفعال می‌کند."
+    },
+    {
+      "kicker": "چه چیزی خاموش می‌شود؟",
+      "title": "پرکردن، گسترش و حذف مولد",
+      "body": "ابزارهایی که تصویر تازه می‌سازند خاکستری یا پنهان می‌شوند؛ اما ابزارهای هوشمند دیگر مثل انتخاب سوژه و ماسک‌گذاری همچنان کار می‌کنند."
+    },
+    {
+      "kicker": "چه چیزی تغییر نمی‌کند؟",
+      "title": "پیش‌فرض همچنان روشن است",
+      "body": "این گزینه به‌طور پیش‌فرض روشن است، اطلاعات هوش مصنوعی ثبت‌شده در فایل‌های قبلی را پاک نمی‌کند و روی افزونه‌های شرکت‌های دیگر اثری ندارد."
+    },
+    {
+      "kicker": "چرا مهم است؟",
+      "title": "پاسخ به نگرانی عکاسان",
+      "body": "این تصمیم پس از نگرانی عکاسان دربارهٔ اصالت تصاویر گرفته شد؛ ادوبی می‌گوید همین گزینه از ژانویه به ایلاستریتور و این‌دیزاین و در بهار به پریمیر و افترافکت هم می‌رسد."
+    }
+  ],
+  "image_prompt": "A vintage photographer's darkroom desk at night with a printed landscape photograph lying on it, and next to it a single large old-fashioned metal wall light switch flipped down to off, a few fading cyan and violet sparkles of light drifting away from the photograph, plain unmarked objects, no rings, no circles, no people, no text, no letters, no logos, cinematic minimalist metaphor for turning off generative AI in photo editing",
+  "sources": [
+    {
+      "name": "Adobe",
+      "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+    },
+    {
+      "name": "DPReview",
+      "url": "https://www.dpreview.com/news/adobe-photoshop-lightroom-generative-ai-toggle/"
+    },
+    {
+      "name": "PetaPixel",
+      "url": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/"
+    }
+  ],
+  "hashtags": [
+    "فتوشاپ",
+    "ادوبی",
+    "هوش_مصنوعی_مولد",
+    "عکاسی",
+    "هوش_مصنوعی"
+  ]
+}
