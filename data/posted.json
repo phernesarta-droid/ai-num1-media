@@ -1530,5 +1530,28 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-17-south-korea-free-ai-for-all",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-17",
+    "format": "news",
+    "story_key": "south-korea-ai-for-all-free-public-ai-agents",
+    "headline": "کره جنوبی برای همهٔ مردم هوش مصنوعی رایگان دولتی راه انداخت",
+    "items": [],
+    "source_urls": [
+      "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt",
+      "https://www.koreatimes.co.kr/business/tech-science/20261214/cover-story-korea-debuts-state-backed-ai-agents-for-free-public-use",
+      "https://www.koreaherald.com/article/10969618"
+    ],
+    "posted_at": "2026-12-17T16:51:37+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-17-south-korea-free-ai-for-all.mp4",
+    "video_path": "posts/2026/12/2026-12-17-south-korea-free-ai-for-all.mp4",
+    "duration": 29.88,
+    "voice": false,
+    "music": "Dentaneosuchus Hunt",
+    "webhook_status": 200
   }
 ]
