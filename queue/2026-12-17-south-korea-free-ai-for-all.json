@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-17-south-korea-free-ai-for-all",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "south-korea-ai-for-all-free-public-ai-agents",
+  "date": "2026-12-17",
+  "tag": "دولت",
+  "headline": "کره جنوبی برای همهٔ مردم هوش مصنوعی رایگان دولتی راه انداخت",
+  "hook": "کره جنوبی یک دستیار هوش مصنوعی دولتی راه انداخته که همهٔ مردم بدون نصب اپ و با یک تماس یا پیامک، رایگان از آن استفاده می‌کنند.",
+  "summary": "دولت کره جنوبی روز ۱۵ دسامبر سرویس «هوش مصنوعی برای همه» (AI for All) را راه انداخت؛ دستیارهای هوش مصنوعی رایگانی که سه کنسرسیوم به رهبری اس‌کی تلکام، کی‌تی و کاکائو ساخته‌اند. مردم می‌توانند با تماس تلفنی، پیامک یا پیام‌رسان کاکائوتاک و بدون نصب اپ، کارهایی مثل رزرو بلیت قطار یا بررسی مزایای دولتی را انجام دهند. به گفتهٔ وزارت علوم کره، امکانات پایه بدون سقف استفاده رایگان می‌ماند، اما برخی خدمات تخصصی ممکن است پولی شوند. کاربران از همان روزهای اول از خطا و محدودیت جست‌وجو خبر داده‌اند و دورهٔ آزمایش عمومی تا ۳۰ دسامبر ادامه دارد؛ دولت برای سال آینده ۲۵۰ میلیارد وون (حدود ۱۸۹ میلیون دلار) بودجه کنار گذاشته است.",
+  "keywords": ["کره جنوبی", "دستیار هوش مصنوعی", "رایگان"],
+  "question": "اگر کشور شما چنین هوش مصنوعی رایگانی راه بیندازد، به آن اعتماد می‌کنید؟",
+  "reel": {
+    "hook": "کره جنوبی: هوش مصنوعی رایگان برای همه",
+    "points": [
+      "دستیار هوش مصنوعی دولتی، رایگان و بدون سقف استفاده برای همهٔ مردم",
+      "با تماس تلفنی، پیامک یا پیام‌رسان؛ بدون نصب هیچ اپی",
+      "اما کاربران از همان روزهای اول خطا و جواب اشتباه گزارش کرده‌اند"
+    ],
+    "image_prompts": [
+      "A night city skyline of glowing apartment towers with thin streams of cyan light flowing from a central tower into every window, dark violet sky, no text, no logos, no flags, metaphor for free AI delivered to every citizen",
+      "A plain unbranded mobile phone lying on a wooden table at night with glowing speech bubbles of light rising from its screen, soft cyan light, no text, no logos, no people, metaphor for talking to an AI by text message",
+      "A vintage desk telephone on a dark table with a soft ribbon of cyan light flowing out of the receiver into the air, no people, no text, no logos, metaphor for reaching an AI with a phone call",
+      "A modern high speed train at a dark empty platform at night with a floating translucent ticket made of light hovering beside it, no people, no text, no logos, metaphor for booking train tickets with an AI",
+      "A glowing digital speech bubble of light with a small flickering red glitch crack running through it, dark background, no text, no logos, metaphor for an AI assistant making early mistakes"
+    ]
+  },
+  "sources": [
+    {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/17/what-is-ai-for-all-south-koreas-free-alternative-to-chatgpt"},
+    {"name": "The Korea Times", "url": "https://www.koreatimes.co.kr/business/tech-science/20261214/cover-story-korea-debuts-state-backed-ai-agents-for-free-public-use"},
+    {"name": "The Korea Herald", "url": "https://www.koreaherald.com/article/10969618"}
+  ],
+  "hashtags": ["کره_جنوبی", "دستیار_هوش_مصنوعی", "هوش_مصنوعی_رایگان", "دولت_هوشمند", "هوش_مصنوعی"]
+}
