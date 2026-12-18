@@ -1554,5 +1554,31 @@
     "music": "Dentaneosuchus Hunt",
     "webhook_status": 200,
     "video_removed_at": "2026-12-17T17:06:39+00:00"
+  },
+  {
+    "id": "2026-12-18-north-korea-crypto-theft-ai",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-18",
+    "format": "news",
+    "story_key": "chainalysis-2026-crypto-theft-record-north-korea-ai",
+    "headline": "رکورد سرقت رمزارز در ۲۰۲۶: ۸ میلیارد دلار سهم هکرهای مرتبط با کره شمالی؛ هوش مصنوعی حمله‌ها را سریع‌تر کرده است",
+    "items": [],
+    "source_urls": [
+      "https://www.chainalysis.com/blog/2027-crypto-crime-report-stolen-funds/",
+      "https://www.scmp.com/week-asia/economics/article/3378540/north-korean-hackers-take-record-us8-billion-crypto-ai-fuels-huge-heists"
+    ],
+    "posted_at": "2026-12-18T05:48:53+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-18-north-korea-crypto-theft-ai-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-18-north-korea-crypto-theft-ai-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-18-north-korea-crypto-theft-ai-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-18-north-korea-crypto-theft-ai-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-18-north-korea-crypto-theft-ai-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-18-north-korea-crypto-theft-ai-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
