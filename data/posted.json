@@ -1601,6 +1601,7 @@
     "duration": 28.74,
     "voice": false,
     "music": "Blue Feather",
-    "webhook_status": 200
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-18T17:07:33+00:00"
   }
 ]
