@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-18-thinking-machines-realtime-model",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "thinking-machines-inkling-interaction-limited-preview",
+  "date": "2026-12-18",
+  "tag": "مدل",
+  "headline": "تینکینگ ماشینز مدل بلادرنگ صوتی و تصویری‌اش را در پیش‌نمایش محدود عرضه کرد",
+  "hook": "تینکینگ ماشینز مدلی عرضه کرده که هم‌زمان صدای شما را می‌شنود، تصویرتان را می‌بیند و همان لحظه جواب می‌دهد.",
+  "summary": "شرکت تینکینگ ماشینز (Thinking Machines Lab) روز ۱۷ دسامبر مدل «اینکلینگ اینترکشن» (Inkling Interaction) را در پیش‌نمایش محدود عرضه کرد؛ یک هوش مصنوعی بلادرنگ که با صدا، ویدیو و اشتراک صفحه کار می‌کند و می‌تواند هم‌زمان بشنود و حرف بزند. یک دموی وب رایگان با تعداد تماس محدود برای بزرگسالان ساکن آمریکا باز شده و توسعه‌دهنده‌ها باید در فهرست انتظار بمانند؛ شرکت می‌گوید دسترسی در ماه‌های آینده برای همه باز می‌شود. طبق آزمون‌های خود شرکت، این دستیار صوتی در یک شاخص گفتاری کمی از مدل بلادرنگ گوگل جلوتر است اما دیرتر شروع به حرف زدن می‌کند، و شرکت پذیرفته که مدل اغلب تا تمام‌شدن حرف کاربر صبر می‌کند.",
+  "keywords": [
+    "تینکینگ ماشینز",
+    "هوش مصنوعی بلادرنگ",
+    "دستیار صوتی"
+  ],
+  "question": "دوست دارید با یک هوش مصنوعی تماس تصویری بگیرید یا هنوز تایپ کردن را ترجیح می‌دهید؟",
+  "reel": {
+    "hook": "هوش مصنوعی‌ای که هم‌زمان می‌شنود و حرف می‌زند",
+    "points": [
+      "مدل تازهٔ تینکینگ ماشینز با صدا، تصویر و صفحهٔ نمایش هم‌زمان کار می‌کند",
+      "دموی رایگان فقط برای بزرگسالان آمریکا؛ توسعه‌دهنده‌ها در فهرست انتظار",
+      "به گفتهٔ خود شرکت، کمی دیرتر از رقیب گوگلی‌اش شروع به حرف زدن می‌کند"
+    ],
+    "image_prompts": [
+      "Two glowing sound waves of light, one cyan and one violet, flowing toward each other and overlapping in the middle of a dark space, no text, no logos, metaphor for an AI that listens and speaks at the same time",
+      "A generic laptop on a dark desk showing an abstract video call window made of soft light with a glowing waveform orb in the center, no faces, no people, no text, no logos, metaphor for a real-time video conversation with an AI",
+      "A single glowing translucent cyan lens of light floating in a dark empty room, thin beams of soft light scanning a plain blank monochrome rectangle of light, minimalist, no colored squares, no grids, no windows, no text, no logos, metaphor for an AI watching a shared screen",
+      "A glowing velvet rope barrier of light in front of a softly lit doorway in a dark room, no people, no text, no logos, metaphor for a limited preview waitlist",
+      "Two streaks of light racing side by side on a dark track, one slightly ahead of the other, motion blur, no text, no logos, metaphor for AI models competing on response speed"
+    ]
+  },
+  "sources": [
+    {
+      "name": "Thinking Machines Lab",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+    }
+  ],
+  "hashtags": [
+    "هوش_مصنوعی_بلادرنگ",
+    "دستیار_صوتی",
+    "تینکینگ_ماشینز",
+    "مدل_هوش_مصنوعی",
+    "هوش_مصنوعی"
+  ]
+}
