@@ -1630,5 +1630,29 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-19-fed-williams-ai-inflation-rates",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-19",
+    "format": "news",
+    "story_key": "ny-fed-williams-ai-demand-inflation-higher-rates",
+    "headline": "رئیس فدرال رزرو نیویورک: تورم ناشی از هوش مصنوعی احتمالاً نرخ بهره بالاتری می‌طلبد",
+    "items": [],
+    "source_urls": [
+      "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215",
+      "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html",
+      "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation"
+    ],
+    "posted_at": "2026-12-19T16:50:56+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-19-fed-williams-ai-inflation-rates.mp4",
+    "video_path": "posts/2026/12/2026-12-19-fed-williams-ai-inflation-rates.mp4",
+    "duration": 29.92,
+    "voice": false,
+    "music": "Decisions",
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-19T17:05:58+00:00"
   }
 ]
