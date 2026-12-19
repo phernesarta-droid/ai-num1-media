@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-19-mistral-5-nano-flash-open-models",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "mistral-5-nano-flash-open-weight-release",
+  "date": "2026-12-19",
+  "tag": "مدل",
+  "headline": "میسترال با دو مدل متن‌باز تازه به رقابت با مدل‌های چینی آمد",
+  "cover_title": "میسترال با دو مدل متن‌باز تازه به جنگ مدل‌های چینی آمد",
+  "hook": "میسترال فرانسه دو مدل متن‌باز تازه منتشر کرده که کوچک‌ترینش روی فقط یک کارت گرافیک اجرا می‌شود و قرار است با مدل‌های چینی رقابت کند.",
+  "summary": "استارتاپ فرانسوی میسترال (Mistral) روز ۱۷ دسامبر دو مدل متن‌باز تازه به نام‌های «میسترال ۵ نانو» و «میسترال ۵ فلش» منتشر کرد. نانو ۹۵ میلیارد پارامتر دارد که در هر لحظه حدود ۷ میلیارد آن فعال است و روی یک کارت گرافیک قدرتمند اجرا می‌شود؛ فلش با ۴۲۲ میلیارد پارامتر (۲۴ میلیارد فعال) به چند کارت گرافیک نیاز دارد. هر دو در پیش‌نمایش عمومی روی هاگینگ‌فیس و رابط برنامه‌نویسی میسترال در دسترس‌اند و برای بیشتر کاربران رایگان‌اند، مگر شرکت‌هایی با درآمد بسیار بالا. به گفتهٔ معاون علمی میسترال، فلش هم‌سطح تازه‌ترین مدل دیپ‌سیک است؛ این شرکت روی دفاع سایبری هم تأکید دارد، هرچند این ادعاها هنوز مستقل بررسی نشده‌اند.",
+  "keywords": [
+    "مدل متن‌باز",
+    "میسترال",
+    "مدل‌های چینی"
+  ],
+  "question": "به نظر شما اروپا می‌تواند در مدل‌های متن‌باز از چین جلو بزند؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "دو مدل متن‌باز تازه از فرانسه",
+      "body": "استارتاپ فرانسوی میسترال روز ۱۷ دسامبر دو مدل متن‌باز به نام‌های «نانو» و «فلش» منتشر کرد که در پیش‌نمایش عمومی در دسترس‌اند."
+    },
+    {
+      "kicker": "نانو",
+      "title": "یک مدل بزرگ روی یک کارت گرافیک",
+      "body": "نانو ۹۵ میلیارد پارامتر دارد اما در هر لحظه فقط حدود ۷ میلیارد آن فعال است؛ به همین دلیل روی یک کارت گرافیک قدرتمند اجرا می‌شود."
+    },
+    {
+      "kicker": "فلش",
+      "title": "هم‌سطح تازه‌ترین مدل دیپ‌سیک؟",
+      "body": "فلش با ۴۲۲ میلیارد پارامتر به چند کارت گرافیک نیاز دارد؛ معاون علمی میسترال می‌گوید هم‌سطح تازه‌ترین مدل دیپ‌سیک است، نه بالاتر از آن."
+    },
+    {
+      "kicker": "چرا مهم است؟",
+      "title": "رقابت اروپا با چین در مدل‌های باز",
+      "body": "مدل‌های متن‌باز چینی در این بازار پیشتازند؛ میسترال می‌خواهد گزینه‌ای اروپایی باشد که برای بیشتر کاربران رایگان است، به‌جز شرکت‌هایی با درآمد بسیار بالا."
+    }
+  ],
+  "image_prompt": "A single glowing translucent glass cube floating above a dark reflective floor, an open lid releasing a soft flowing ribbon of cyan and violet light particles into a dark starry space, minimalist, no screens, no displays, no servers, no people, no flags, no text, no letters, no numbers, no logos, cinematic metaphor for an open AI model released freely to the world",
+  "sources": [
+    {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/"
+    },
+    {
+      "name": "VentureBeat",
+      "url": "https://venturebeat.com/technology/mistral-5-surprises-with-nano-and-flash-models-that-outperform-its-prior-flagship-at-1-11-to-2-5-the-size-and-nano-runs-on-a-single-gpu"
+    }
+  ],
+  "hashtags": [
+    "میسترال",
+    "مدل_متن_باز",
+    "هوش_مصنوعی_اروپا",
+    "مدل_زبانی",
+    "هوش_مصنوعی"
+  ]
+}
