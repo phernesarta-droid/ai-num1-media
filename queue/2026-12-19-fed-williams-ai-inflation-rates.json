@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-19-fed-williams-ai-inflation-rates",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "ny-fed-williams-ai-demand-inflation-higher-rates",
+  "date": "2026-12-19",
+  "tag": "اقتصاد",
+  "headline": "رئیس فدرال رزرو نیویورک: تورم ناشی از هوش مصنوعی احتمالاً نرخ بهره بالاتری می‌طلبد",
+  "hook": "یکی از مهم‌ترین مقام‌های فدرال رزرو می‌گوید رونق هوش مصنوعی تورم را بالا برده و احتمالاً نرخ بهره را هم بالاتر می‌برد.",
+  "summary": "جان ویلیامز (John Williams)، رئیس فدرال رزرو نیویورک، در سخنرانی ۱۵ دسامبر فشار قیمتی ناشی از رونق هوش مصنوعی را «محرک پایدار» تورم خواند و گفت افزایش بیشتر نرخ بهره «احتمالاً سال آینده مناسب خواهد بود». او روز ۱۸ دسامبر به سی‌ان‌بی‌سی گفت هزینه‌های مرتبط با هوش مصنوعی تقاضا را بالا برده و قیمت‌ها را برای مصرف‌کنندگان و شرکت‌ها افزایش داده است، و تقاضای قوی‌تر یعنی نرخ بهره کمی بالاتر؛ هرچند نگفت چقدر. فدرال رزرو ۹ دسامبر نرخ بهره را یک‌چهارم درصد بالا برد و ویلیامز همچنان انتظار دارد تورم با سیاست سخت‌گیرانه‌تر و کم‌رنگ‌شدن شوک‌های عرضه به‌مرور آرام شود.",
+  "keywords": ["فدرال رزرو", "تورم", "نرخ بهره"],
+  "question": "به نظر شما رونق هوش مصنوعی در نهایت زندگی را گران‌تر می‌کند یا ارزان‌تر؟",
+  "reel": {
+    "hook": "هوش مصنوعی نرخ بهره را بالا می‌برد؟",
+    "points": [
+      "رئیس فدرال رزرو نیویورک: تقاضای هوش مصنوعی قیمت‌ها را بالا برده است",
+      "به گفتهٔ او، احتمالاً سال آینده نرخ بهره باید باز هم بالا برود",
+      "با این حال انتظار دارد تورم به‌مرور آرام شود"
+    ],
+    "image_prompts": [
+      "A glowing upward arrow made of cyan light rising through a dark sky above a city of data center buildings at night, no text, no numbers, no logos, no people, metaphor for AI driving up prices",
+      "Rows of glowing data center server racks in a vast dark hall with a soft warm red glow rising from the floor like heat, no text, no logos, no people, metaphor for AI spending heating up the economy",
+      "A classical stone column building at night lit by soft cyan and violet light, a translucent glowing dial of light floating in front of it with its needle turning upward, no text, no numbers, no flags, no logos, no people, metaphor for a central bank raising interest rates",
+      "A shopping cart made of glowing violet light lines in a dark empty space, small floating price tags of light without any text rising upward, no text, no numbers, no logos, no people, metaphor for rising consumer prices",
+      "A dark stormy sky slowly clearing at the horizon with calm soft cyan light breaking through over a still sea, no text, no logos, no people, metaphor for inflation cooling over time"
+    ]
+  },
+  "sources": [
+    {"name": "Federal Reserve Bank of New York", "url": "https://www.newyorkfed.org/newsevents/speeches/2026/wil261215"},
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html"},
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-15/fed-s-williams-says-more-tightening-needed-to-curb-inflation"}
+  ],
+  "hashtags": ["فدرال_رزرو", "تورم", "نرخ_بهره", "اقتصاد_هوش_مصنوعی", "هوش_مصنوعی"]
+}
