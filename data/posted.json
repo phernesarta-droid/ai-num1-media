@@ -1680,5 +1680,29 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-20-central-banks-cash-ai-cyberattacks",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-20",
+    "format": "news",
+    "story_key": "central-banks-urge-cash-on-hand-ai-cyberattacks",
+    "headline": "بانک‌های مرکزی به مردم توصیه می‌کنند برای حمله‌های سایبری مجهز به هوش مصنوعی پول نقد نگه دارند",
+    "items": [],
+    "source_urls": [
+      "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-chief-urges-cash-holdings-amid-cyber-attack-risks",
+      "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/",
+      "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks",
+      "https://www.bis.org/speeches/20261216-2026-financial-stability-review-launch"
+    ],
+    "posted_at": "2026-12-20T16:51:00+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-20-central-banks-cash-ai-cyberattacks.mp4",
+    "video_path": "posts/2026/12/2026-12-20-central-banks-cash-ai-cyberattacks.mp4",
+    "duration": 29.0,
+    "voice": false,
+    "music": "Dentaneosuchus Hunt",
+    "webhook_status": 200
   }
 ]
