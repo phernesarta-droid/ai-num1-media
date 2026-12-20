@@ -1654,5 +1654,31 @@
     "music": "Decisions",
     "webhook_status": 200,
     "video_removed_at": "2026-12-19T17:05:58+00:00"
+  },
+  {
+    "id": "2026-12-20-pew-americans-sour-on-ai",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-20",
+    "format": "news",
+    "story_key": "pew-2026-americans-views-ai-more-negative",
+    "headline": "نظرسنجی پیو: نگاه آمریکایی‌ها به هوش مصنوعی در ۲۰۲۶ منفی‌تر شد؛ ۷۲ درصد می‌گویند خیلی سریع پیش می‌رود",
+    "items": [],
+    "source_urls": [
+      "https://www.pewresearch.org/internet/2026/12/09/americans-views-of-ai-turned-more-negative-in-2026/",
+      "https://fortune.com/2026/12/19/americans-ai-negative-pew-survey-1-trillion-investment/"
+    ],
+    "posted_at": "2026-12-20T05:48:42+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-20-pew-americans-sour-on-ai-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-20-pew-americans-sour-on-ai-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-20-pew-americans-sour-on-ai-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-20-pew-americans-sour-on-ai-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-20-pew-americans-sour-on-ai-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-20-pew-americans-sour-on-ai-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
