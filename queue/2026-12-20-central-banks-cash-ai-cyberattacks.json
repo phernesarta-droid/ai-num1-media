@@ -1,0 +1,36 @@
+{
+  "id": "2026-12-20-central-banks-cash-ai-cyberattacks",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "central-banks-urge-cash-on-hand-ai-cyberattacks",
+  "date": "2026-12-20",
+  "tag": "امنیت",
+  "headline": "بانک‌های مرکزی به مردم توصیه می‌کنند برای حمله‌های سایبری مجهز به هوش مصنوعی پول نقد نگه دارند",
+  "hook": "حالا حتی بانک‌های مرکزی هم توصیه می‌کنند در دوران حمله‌های سایبری مجهز به هوش مصنوعی، کمی پول نقد در خانه نگه دارید.",
+  "summary": "تیف مکلم (Tiff Macklem)، رئیس بانک مرکزی کانادا، در سخنرانی‌ای در ونکوور گفت باید منتظر رخدادها و قطعی‌های بیشتر بود و به مردم توصیه کرد برای روز مبادای حمله سایبری کمی پول نقد کنار بگذارند. مرکز امنیت سایبری کانادا هم نگه‌داشتن مقدار کمی پول نقد با اسکناس‌های خرد و داشتن چند روش پرداخت را پیشنهاد می‌کند و مارک کارنی، نخست‌وزیر کانادا، این توصیه را «مقداری معقول» خواند. در بریتانیا هم کارزار دولتی آمادگی، نگه‌داشتن پول نقد برای قطعی کارت‌ها و خودپردازها را توصیه می‌کند. بانک تسویه بین‌المللی (BIS) هم هشدار داده که مهاجمان بیش از پیش از هوش مصنوعی برای خودکار کردن حمله‌های پیچیده استفاده می‌کنند.",
+  "keywords": ["پول نقد", "حمله سایبری", "هوش مصنوعی"],
+  "question": "شما هنوز پول نقد در خانه نگه می‌دارید یا همه‌چیز را به کارت سپرده‌اید؟",
+  "reel": {
+    "hook": "بانک‌های مرکزی: کمی پول نقد نگه دارید",
+    "points": [
+      "رئیس بانک مرکزی کانادا: برای روز حملهٔ سایبری کمی پول نقد کنار بگذارید",
+      "بانک تسویهٔ بین‌المللی: مهاجمان حمله‌ها را با هوش مصنوعی خودکار می‌کنند",
+      "بریتانیا هم نگه‌داشتن پول نقد برای قطعی کارت و خودپرداز را توصیه می‌کند"
+    ],
+    "image_prompts": [
+      "A small plain unmarked metal cash box slightly open on a wooden kitchen table at night lit by a warm lamp, a few plain blank paper bills with no printing inside, no faces, no text, no numbers, no symbols, no logos, no people, metaphor for keeping emergency cash at home",
+      "A dark city skyline at night where the lights of buildings flicker off one by one as a glowing red digital wave of light sweeps across, no text, no logos, no people, metaphor for a cyberattack causing outages",
+      "A swarm of tiny glowing red geometric drones of light moving in perfect formation through a dark digital tunnel of cyan grid lines, no text, no logos, no people, metaphor for hackers automating attacks with artificial intelligence",
+      "A plain unbranded card payment terminal on a dark shop counter with a dim dead screen and a small red glowing warning light, no text, no letters, no numbers, no logos, no people, metaphor for card payments failing",
+      "A sturdy glowing shield of soft cyan light protecting a small plain wallet on a dark table, gentle particles of light around it, no text, no logos, no people, metaphor for being prepared"
+    ]
+  },
+  "sources": [
+    {"name": "Bloomberg", "url": "https://www.bloomberg.com/news/articles/2026-12-15/bank-of-canada-chief-urges-cash-holdings-amid-cyber-attack-risks"},
+    {"name": "Fortune", "url": "https://fortune.com/2026/12/19/central-banks-cash-financial-sector-ai-cyberattacks-payments-disruption/"},
+    {"name": "Al Jazeera", "url": "https://www.aljazeera.com/news/2026/12/17/canadas-prime-minister-mark-carney-urges-preparedness-for-ai-cyberattacks"},
+    {"name": "BIS", "url": "https://www.bis.org/speeches/20261216-2026-financial-stability-review-launch"}
+  ],
+  "hashtags": ["پول_نقد", "امنیت_سایبری", "بانک_مرکزی", "حمله_سایبری", "هوش_مصنوعی"]
+}
