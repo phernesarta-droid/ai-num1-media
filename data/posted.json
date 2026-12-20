@@ -1703,6 +1703,7 @@
     "duration": 29.0,
     "voice": false,
     "music": "Dentaneosuchus Hunt",
-    "webhook_status": 200
+    "webhook_status": 200,
+    "video_removed_at": "2026-12-20T17:06:02+00:00"
   }
 ]
