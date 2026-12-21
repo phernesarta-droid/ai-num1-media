@@ -1,0 +1,58 @@
+{
+  "id": "2026-12-21-senate-ai-chip-export-bills",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "us-senate-passes-ai-chip-export-control-bills-dec-2026",
+  "date": "2026-12-21",
+  "tag": "سیاست",
+  "headline": "سنای آمریکا سه لایحهٔ کنترل صادرات تراشه‌های هوش مصنوعی به چین را تصویب کرد",
+  "hook": "سنای آمریکا به اتفاق آرا سه لایحه را تصویب کرد که دسترسی چین به پیشرفته‌ترین تراشه‌های هوش مصنوعی را سخت‌تر می‌کند.",
+  "summary": "سنای آمریکا به اتفاق آرا سه لایحهٔ کنترل صادرات را تصویب کرد که حالا به مجلس نمایندگان می‌رود. طبق یکی از آن‌ها، صادرات تراشه‌های پیشرفتهٔ هوش مصنوعی برای مراکز داده به چین (از جمله هنگ‌کنگ و ماکائو) و دیگر کشورهای نگران‌کننده مجوز لازم دارد؛ دومی سازوکاری برای ردیابی محل تراشه‌های صادراتی می‌سازد و صادرکنندگان را موظف به گزارش انحراف محموله‌ها می‌کند؛ و سومی از نهادهای آمریکایی می‌خواهد با متحدان برای جلوگیری از صدور تجهیزات تراشه‌سازی همکاری کنند. این تصویب در میانهٔ بررسی‌ها دربارهٔ رسیدن تراشه‌های انویدیا به چین انجام شد و وزارت خارجهٔ چین آمریکا را به سوءاستفاده از کنترل صادرات متهم کرد و وعدهٔ «اقدام قاطع» داد. اگر مجلس نمایندگان این لایحه‌ها را با اکثریت دوسوم تصویب نکند، روند از ژانویه دوباره شروع می‌شود.",
+  "keywords": [
+    "سنای آمریکا",
+    "تراشه‌های هوش مصنوعی",
+    "کنترل صادرات"
+  ],
+  "question": "به نظر شما این محدودیت‌ها جلوی پیشرفت هوش مصنوعی چین را می‌گیرد؟",
+  "reel": {
+    "hook": "سنای آمریکا راه تراشه‌ها به چین را می‌بندد",
+    "points": [
+      "صادرات تراشه‌های پیشرفتهٔ هوش مصنوعی به چین بدون مجوز ممنوع می‌شود",
+      "محل تراشه‌های صادراتی باید قابل ردیابی باشد",
+      "حالا نوبت مجلس نمایندگان است؛ چین وعدهٔ اقدام قاطع داده"
+    ],
+    "image_prompts": [
+      "A grand classical domed capitol-like building silhouette at night lit by cool cyan light, a single glowing computer chip of light floating above it, no flags, no text, no logos, no people, metaphor for lawmakers acting on AI chips",
+      "A heavy steel gate of light slowly closing across a dark shipping port at night, glowing computer chips on a conveyor stopping in front of it, no flags, no text, no logos, no people, metaphor for chip export controls",
+      "A single glowing computer chip on a dark surface with a thin pulsing beam of cyan light rising from it to a faint digital map grid above, no text, no letters, no logos, no people, metaphor for tracking the location of exported chips",
+      "Two large stone pillars of light facing each other across a dark divide, sparks of red and cyan light between them, no flags, no text, no logos, no people, metaphor for tension between two powers over technology",
+      "A long empty hallway of a legislative building at night with a soft spotlight on a closed wooden door at the end, no text, no flags, no logos, no people, metaphor for a bill awaiting a vote"
+    ]
+  },
+  "sources": [
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html"
+    },
+    {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+      "name": "SCMP",
+      "url": "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
+    }
+  ],
+  "hashtags": [
+    "تراشه",
+    "کنترل_صادرات",
+    "سنای_آمریکا",
+    "چین",
+    "هوش_مصنوعی"
+  ]
+}
