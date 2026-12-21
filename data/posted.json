@@ -1732,5 +1732,29 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-21-senate-ai-chip-export-bills",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-21",
+    "format": "news",
+    "story_key": "us-senate-passes-ai-chip-export-control-bills-dec-2026",
+    "headline": "سنای آمریکا سه لایحهٔ کنترل صادرات تراشه‌های هوش مصنوعی به چین را تصویب کرد",
+    "items": [],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "https://www.bloomberg.com/news/articles/2026-12-20/chips-export-controls-pass-us-senate-head-to-house-for-votes",
+      "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "https://www.scmp.com/news/world/united-states-canada/article/3378776/us-senate-passes-chip-export-restrictions-wake-nvidia-scandal"
+    ],
+    "posted_at": "2026-12-21T16:55:24+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-21-senate-ai-chip-export-bills.mp4",
+    "video_path": "posts/2026/12/2026-12-21-senate-ai-chip-export-bills.mp4",
+    "duration": 29.94,
+    "voice": false,
+    "music": "Blue Feather",
+    "webhook_status": 200
   }
 ]
