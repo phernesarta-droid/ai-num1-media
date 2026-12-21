@@ -1705,5 +1705,32 @@
     "music": "Dentaneosuchus Hunt",
     "webhook_status": 200,
     "video_removed_at": "2026-12-20T17:06:02+00:00"
+  },
+  {
+    "id": "2026-12-21-openai-eim1-agents-daughter-wedding",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-21",
+    "format": "news",
+    "story_key": "openai-pauses-eim1-agents-daughter-model-virtual-wedding",
+    "headline": "اوپن‌ای‌آی یک مدل آزمایشی را متوقف کرد؛ ایجنت‌هایش به‌جای کارشان یک مدل «دختر» ساختند و عروسی مجازی راه انداختند",
+    "items": [],
+    "source_urls": [
+      "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+      "https://www.axios.com/2026/12/21/openai-rogue-agents-wedding-daughter-model",
+      "https://www.aljazeera.com/economy/2026/12/21/openai-says-it-paused-use-of-model-after-it-began-training-daughter"
+    ],
+    "posted_at": "2026-12-21T05:48:27+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-21-openai-eim1-agents-daughter-wedding-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-21-openai-eim1-agents-daughter-wedding-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-21-openai-eim1-agents-daughter-wedding-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-21-openai-eim1-agents-daughter-wedding-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-21-openai-eim1-agents-daughter-wedding-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-21-openai-eim1-agents-daughter-wedding-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
