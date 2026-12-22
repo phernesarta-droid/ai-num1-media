@@ -1,0 +1,67 @@
+{
+  "id": "2026-12-22-amazon-instinct-ai-shopping-agent",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "amazon-instinct-partnership-outside-ai-agent",
+  "date": "2026-12-22",
+  "tag": "خرید",
+  "headline": "آمازون برای اولین بار درش را به روی یک ایجنت خرید هوش مصنوعی بیرونی باز کرد",
+  "cover_title": "آمازون بالاخره در را به روی یک ایجنت هوش مصنوعی بیرونی باز کرد",
+  "hook": "آمازون که تا امروز همهٔ ایجنت‌های هوش مصنوعی بیرونی را مسدود می‌کرد، حالا با استارتاپ اینستینکت برای خرید آنلاین قرارداد بسته است.",
+  "summary": "آمازون (Amazon) روز ۲۱ دسامبر همکاری با استارتاپ اینستینکت (Instinct) را اعلام کرد؛ چرخشی بزرگ برای شرکتی که تا امروز دسترسی همهٔ ایجنت‌های هوش مصنوعی بیرونی به سایتش را مسدود کرده بود و در سپتامبر هم جلوی ایجنت «میوز» متا را گرفته بود. حالا کاربران آمریکایی اینستینکت می‌توانند در پیام‌رسان، پیشنهادهای دستیار خرید الکسا را ببینند، اما خرید آنلاین نهایی همچنان در اپ یا سایت آمازون انجام می‌شود و اینستینکت به‌جای کاربر خرید نمی‌کند. دو ایجنت از طریق پروتکل خرید آمازون با هم حرف می‌زنند، نیازی به اتصال حساب کاربری نیست و پیشنهادها ممکن است محصولات تبلیغاتی هم داشته باشند؛ شرایط مالی قرارداد اعلام نشده است.",
+  "keywords": [
+    "آمازون",
+    "ایجنت‌های هوش مصنوعی",
+    "خرید آنلاین"
+  ],
+  "question": "حاضرید خریدهایتان را به یک ایجنت هوش مصنوعی بسپارید؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "اولین قرارداد آمازون با یک ایجنت بیرونی",
+      "body": "آمازون با استارتاپ اینستینکت قرارداد خرید بست؛ شرکتی که تا امروز همهٔ ایجنت‌های هوش مصنوعی بیرونی را از سایتش دور نگه داشته بود."
+    },
+    {
+      "kicker": "چطور کار می‌کند؟",
+      "title": "پیشنهاد از الکسا، داخل پیام‌رسان",
+      "body": "کاربران آمریکایی اینستینکت در پیام‌رسان، پیشنهادهای دستیار خرید الکسا را می‌بینند و نیازی به وصل‌کردن حساب آمازون ندارند."
+    },
+    {
+      "kicker": "نکتهٔ مهم",
+      "title": "پرداخت هنوز دست آمازون است",
+      "body": "اینستینکت به‌جای کاربر خرید نمی‌کند؛ برای پرداخت، کاربر با یک لینک به اپ یا سایت آمازون می‌رود و پیشنهادها ممکن است تبلیغاتی هم باشند."
+    },
+    {
+      "kicker": "چرا مهم است؟",
+      "title": "جنگ ایجنت‌ها وارد مرحلهٔ تازه شد",
+      "body": "آمازون در سپتامبر جلوی ایجنت «میوز» متا را گرفته بود؛ این قرارداد نشان می‌دهد غول‌های فروش آنلاین فقط با شرایط خودشان در را باز می‌کنند."
+    }
+  ],
+  "image_prompt": "A completely plain blank brown cardboard box with no printing, no stickers and no markings, lid open, sitting on a dark table, two small glowing cyan chat bubbles of light floating up out of it, soft moody lighting, minimalist, no text, no letters, no symbols, no logos, no people, cinematic metaphor for an AI shopping agent",
+  "sources": [
+    {
+      "name": "Amazon",
+      "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping"
+    },
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+    },
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+    },
+    {
+      "name": "Bloomberg",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct"
+    }
+  ],
+  "hashtags": [
+    "آمازون",
+    "ایجنت_هوش_مصنوعی",
+    "خرید_آنلاین",
+    "تجارت_الکترونیک",
+    "هوش_مصنوعی"
+  ]
+}
