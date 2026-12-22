@@ -1757,5 +1757,33 @@
     "music": "Blue Feather",
     "webhook_status": 200,
     "video_removed_at": "2026-12-21T17:10:26+00:00"
+  },
+  {
+    "id": "2026-12-22-amazon-instinct-ai-shopping-agent",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-22",
+    "format": "news",
+    "story_key": "amazon-instinct-partnership-outside-ai-agent",
+    "headline": "آمازون برای اولین بار درش را به روی یک ایجنت خرید هوش مصنوعی بیرونی باز کرد",
+    "items": [],
+    "source_urls": [
+      "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+      "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+      "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "https://www.bloomberg.com/news/articles/2026-12-21/amazon-teams-up-with-ai-personal-assistant-startup-instinct"
+    ],
+    "posted_at": "2026-12-22T05:48:40+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-22-amazon-instinct-ai-shopping-agent-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-22-amazon-instinct-ai-shopping-agent-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-22-amazon-instinct-ai-shopping-agent-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-22-amazon-instinct-ai-shopping-agent-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-22-amazon-instinct-ai-shopping-agent-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-22-amazon-instinct-ai-shopping-agent-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
