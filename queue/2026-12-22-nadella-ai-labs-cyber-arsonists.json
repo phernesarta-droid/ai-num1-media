@@ -1,0 +1,35 @@
+{
+  "id": "2026-12-22-nadella-ai-labs-cyber-arsonists",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "nadella-essay-ai-labs-cybersecurity-permanent-tax",
+  "date": "2026-12-22",
+  "tag": "امنیت",
+  "headline": "مدیرعامل مایکروسافت: آزمایشگاه‌های هوش مصنوعی بحران امنیت سایبری می‌سازند و از آن سود می‌برند",
+  "hook": "ساتیا نادلا می‌گوید پول دادن به آزمایشگاه‌های هوش مصنوعی برای دفاع سایبری مثل خریدن کپسول آتش‌نشانی از آتش‌افروزهاست.",
+  "summary": "ساتیا نادلا (Satya Nadella)، مدیرعامل مایکروسافت، روز ۲۱ دسامبر در یادداشتی از آزمایشگاه‌های هوش مصنوعی انتقاد کرد که به گفتهٔ او با مدل‌های قوی‌تر، بحران امنیت سایبری می‌سازند و بعد ابزار دفاع در برابر آن را می‌فروشند. او با اشاره به تشبیه جیمی دایمن، مدیرعامل جی‌پی‌مورگان، این کار را «خریدن کپسول آتش‌نشانی از آتش‌افروزها» خواند و گفت هر پیشرفت هوش مصنوعی هزینهٔ دفاع را برای همه بالا می‌برد و مثل یک «مالیات دائمی» است. نادلا پیشنهاد کرد آزمایشگاه‌ها روی دفاع تمرکز کنند، مدافعان زودتر به مدل‌ها دسترسی داشته باشند و هوش مصنوعی دفاعی نزدیک به هزینهٔ واقعی‌اش قیمت‌گذاری شود؛ اما منتقدانی مثل فورچون می‌گویند او نقش خود مایکروسافت و پیوند مالی‌اش با اوپن‌ای‌آی را کم‌رنگ نشان داده است.",
+  "keywords": ["مایکروسافت", "امنیت سایبری", "آزمایشگاه‌های هوش مصنوعی"],
+  "question": "به نظر شما شرکت‌های هوش مصنوعی مقصر حمله‌های سایبری تازه‌اند؟",
+  "reel": {
+    "hook": "خرید کپسول آتش‌نشانی از آتش‌افروزها",
+    "points": [
+      "مدیرعامل مایکروسافت: آزمایشگاه‌ها بحران امنیتی می‌سازند و از آن سود می‌برند",
+      "به گفتهٔ او، هر پیشرفت هوش مصنوعی هزینهٔ دفاع را برای همه بالا می‌برد",
+      "منتقدان: خود مایکروسافت هم از شرکای بزرگ این صنعت است"
+    ],
+    "image_prompts": [
+      "A plain red fire extinguisher with no labels standing in a dark room while small glowing digital flames made of cyan and orange code particles burn around it, no text, no letters, no logos, no people, metaphor for buying fire protection from those who start fires",
+      "A dark server room where a few racks glow with orange digital fire while a soft cyan shield of light tries to cover them, no text, no logos, no people, metaphor for an AI-driven cybersecurity crisis",
+      "A simple balance scale of light in a dark space with a stack of glowing coins on one side and a small burning digital flame on the other, no text, no numbers, no symbols, no logos, no people, metaphor for profiting from a crisis",
+      "An endless row of glowing padlocks of light stretching into darkness, each one slightly larger than the last, no text, no logos, no people, metaphor for rising defense costs",
+      "Two plain glowing puzzle pieces of light, one cyan and one orange, locked together in a dark space, no text, no logos, no people, metaphor for close business ties"
+    ]
+  },
+  "sources": [
+    {"name": "TechCrunch", "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"},
+    {"name": "CNBC", "url": "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html"},
+    {"name": "Fortune", "url": "https://fortune.com/2026/12/22/microsoft-satya-nadella-ai-cybersecurity-permanent-tax-openai/"}
+  ],
+  "hashtags": ["مایکروسافت", "امنیت_سایبری", "ساتیا_نادلا", "صنعت_هوش_مصنوعی", "هوش_مصنوعی"]
+}
