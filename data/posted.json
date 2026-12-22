@@ -1785,5 +1785,28 @@
     ],
     "image_mode": "ai",
     "webhook_status": 200
+  },
+  {
+    "id": "2026-12-22-nadella-ai-labs-cyber-arsonists",
+    "type": "reel",
+    "kind": "news",
+    "slot": "evening",
+    "date": "2026-12-22",
+    "format": "news",
+    "story_key": "nadella-essay-ai-labs-cybersecurity-permanent-tax",
+    "headline": "مدیرعامل مایکروسافت: آزمایشگاه‌های هوش مصنوعی بحران امنیت سایبری می‌سازند و از آن سود می‌برند",
+    "items": [],
+    "source_urls": [
+      "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "https://www.cnbc.com/2026/12/21/microsoft-nadella-ai-cyberattack-defense-costs.html",
+      "https://fortune.com/2026/12/22/microsoft-satya-nadella-ai-cybersecurity-permanent-tax-openai/"
+    ],
+    "posted_at": "2026-12-22T16:51:17+00:00",
+    "video_url": "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-22-nadella-ai-labs-cyber-arsonists.mp4",
+    "video_path": "posts/2026/12/2026-12-22-nadella-ai-labs-cyber-arsonists.mp4",
+    "duration": 29.68,
+    "voice": false,
+    "music": "Decisions",
+    "webhook_status": 200
   }
 ]
