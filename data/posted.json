@@ -1809,5 +1809,31 @@
     "music": "Decisions",
     "webhook_status": 200,
     "video_removed_at": "2026-12-22T17:06:19+00:00"
+  },
+  {
+    "id": "2026-12-23-robinhood-ai-agents-trading",
+    "type": "carousel",
+    "kind": "news",
+    "slot": "morning",
+    "date": "2026-12-23",
+    "format": "news",
+    "story_key": "robinhood-agentic-trading-muse-chatgpt-grok",
+    "headline": "رابین‌هود حالا اجازه می‌دهد چت‌جی‌پی‌تی، گراک و میوز به‌جای کاربران سهام بخرند و بفروشند",
+    "items": [],
+    "source_urls": [
+      "https://robinhood.com/newsroom/robinhood-muse-chatgpt-grokbot/",
+      "https://www.scmp.com/business/china-business/article/3378990/agents-take-wheel-robinhoods-ai-retail-trading-leap-draws-contrast-china"
+    ],
+    "posted_at": "2026-12-23T05:48:52+00:00",
+    "image_urls": [
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-23-robinhood-ai-agents-trading-01.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-23-robinhood-ai-agents-trading-02.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-23-robinhood-ai-agents-trading-03.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-23-robinhood-ai-agents-trading-04.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-23-robinhood-ai-agents-trading-05.jpg",
+      "https://phernesarta-droid.github.io/ai-num1-media/posts/2026/12/2026-12-23-robinhood-ai-agents-trading-06.jpg"
+    ],
+    "image_mode": "ai",
+    "webhook_status": 200
   }
 ]
