@@ -1,0 +1,63 @@
+{
+  "id": "2026-12-24-altman-federal-ai-agency",
+  "type": "carousel",
+  "kind": "news",
+  "slot": "morning",
+  "story_key": "altman-proposes-federal-ai-agency-frontier-labs",
+  "date": "2026-12-24",
+  "tag": "قانون‌گذاری",
+  "headline": "سم آلتمن خواستار یک نهاد فدرال تازه برای نظارت بر قوی‌ترین آزمایشگاه‌های هوش مصنوعی شد",
+  "cover_title": "سم آلتمن: دولت آمریکا باید ناظر تازه‌ای برای هوش مصنوعی بسازد",
+  "hook": "سم آلتمن، مدیرعامل اوپن‌ای‌آی، حالا خودش از دولت آمریکا می‌خواهد برای ایمنی هوش مصنوعی یک ناظر تازه بسازد.",
+  "summary": "سم آلتمن (Sam Altman)، مدیرعامل اوپن‌ای‌آی، از دولت آمریکا خواسته یک نهاد فدرال تازه بسازد تا مردم را از آسیب‌های هوش مصنوعی محافظت کند؛ به گفتهٔ او ایمنی هوش مصنوعی به توجه دولت فدرال نیاز دارد. او می‌گوید این نهاد فقط باید روی قوی‌ترین آزمایشگاه‌ها و سیستم‌هایی تمرکز کند که می‌توانند آسیب فاجعه‌بار بزنند؛ این سیستم‌ها باید زیر «سقف‌های مشترک توانایی» بمانند و برای عبور از آن، پروندهٔ ایمنی ارائه کنند. به گزارش اکسیوس، اوپن‌ای‌آی یک نهاد بین‌المللی همراه را هم پیشنهاد کرده است؛ اما سناتور مارک وارنر به سی‌ان‌بی‌سی گفته فکر نمی‌کند این نظارت فدرال عملی شود.",
+  "keywords": [
+    "سم آلتمن",
+    "ایمنی هوش مصنوعی",
+    "نظارت فدرال"
+  ],
+  "question": "به نظر شما ساختن یک ناظر دولتی، هوش مصنوعی را امن‌تر می‌کند؟",
+  "slides": [
+    {
+      "kicker": "چه اتفاقی افتاد؟",
+      "title": "آلتمن ناظر دولتی می‌خواهد",
+      "body": "مدیرعامل اوپن‌ای‌آی از دولت آمریکا خواسته یک نهاد فدرال تازه برای محافظت از مردم در برابر آسیب‌های هوش مصنوعی بسازد."
+    },
+    {
+      "kicker": "دامنهٔ نظارت",
+      "title": "فقط قوی‌ترین آزمایشگاه‌ها",
+      "body": "به گفتهٔ آلتمن، این نهاد فقط باید روی قوی‌ترین آزمایشگاه‌ها و سیستم‌هایی تمرکز کند که می‌توانند آسیب فاجعه‌بار بزنند."
+    },
+    {
+      "kicker": "قواعد پیشنهادی",
+      "title": "سقف توانایی و پروندهٔ ایمنی",
+      "body": "سیستم‌ها باید زیر سقف‌های مشترک توانایی بمانند و برای عبور از آن، پروندهٔ ایمنی ارائه کنند؛ یک نهاد بین‌المللی همراه هم پیشنهاد شده است."
+    },
+    {
+      "kicker": "واکنش‌ها",
+      "title": "همه خوش‌بین نیستند",
+      "body": "سناتور مارک وارنر به سی‌ان‌بی‌سی گفته فکر نمی‌کند این طرح عملی شود؛ دیگر رهبران صنعت هنوز به پیشنهاد آلتمن واکنش نشان نداده‌اند."
+    }
+  ],
+  "image_prompt": "A minimalist row of smooth plain white columns under a completely plain undecorated triangular roof, glowing softly in cyan light at night, a translucent dome of light protecting a small glowing abstract network sphere at the foot of the steps, no sculptures, no statues, no reliefs, no faces, no flags, no text, no letters, no logos, no people, cinematic metaphor for government oversight of artificial intelligence",
+  "sources": [
+    {
+      "name": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    },
+    {
+      "name": "Axios",
+      "url": "https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies"
+    },
+    {
+      "name": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
+    }
+  ],
+  "hashtags": [
+    "سم_آلتمن",
+    "اوپن_ای_آی",
+    "ایمنی_هوش_مصنوعی",
+    "قانون_گذاری",
+    "هوش_مصنوعی"
+  ]
+}
