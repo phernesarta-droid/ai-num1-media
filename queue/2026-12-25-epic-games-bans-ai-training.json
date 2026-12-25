@@ -1,0 +1,54 @@
+{
+  "id": "2026-12-25-epic-games-bans-ai-training",
+  "type": "reel",
+  "kind": "news",
+  "slot": "evening",
+  "story_key": "epic-games-terms-ban-ai-training-fortnite",
+  "date": "2026-12-25",
+  "tag": "بازی",
+  "headline": "اپیک گیمز آموزش هوش مصنوعی با کد و محتوای فورتنایت را ممنوع کرد",
+  "hook": "اپیک گیمز که خودش از هوش مصنوعی استفاده می‌کند، حالا آموزش هوش مصنوعی با محتوای فورتنایت را ممنوع کرده است.",
+  "summary": "اپیک گیمز (Epic Games) شرایط استفادهٔ بازی‌هایش را به‌روز کرده و حالا استفاده از کد و محتوای بازی‌هایی مثل فورتنایت، راکت لیگ و فال گایز برای آموزش هوش مصنوعی مولد یا به‌عنوان ورودی آن ممنوع است. شرایط تازه از ۲۱ ژانویه اجرا می‌شود و بازیکنان برای ادامهٔ بازی باید آن را بپذیرند؛ به گزارش انگجت، این قانون شامل موتور آنریل و فروشگاه اپیک نمی‌شود. تیم سوینی، مدیرعامل اپیک، گفته مشکلی با آموزش روی کد عمومی موتور ندارد و دلیل این ممنوعیت این است که فورتنایت ترکیبی از کار اپیک و مالکیت فکری دیگران و سازندگان است. منتقدان این موضع را دوگانه می‌دانند، چون خود اپیک از ابزارهای هوش مصنوعی استفاده می‌کند و اجرای این قانون هم هنوز روشن نیست.",
+  "keywords": [
+    "اپیک گیمز",
+    "فورتنایت",
+    "آموزش هوش مصنوعی"
+  ],
+  "question": "به نظر شما شرکت‌ها حق دارند جلوی آموزش هوش مصنوعی با محتوایشان را بگیرند؟",
+  "reel": {
+    "hook": "ممنوعیت آموزش هوش مصنوعی با فورتنایت",
+    "points": [
+      "اپیک گیمز آموزش هوش مصنوعی با کد و محتوای بازی‌هایش را ممنوع کرد",
+      "شرایط تازه از ۲۱ ژانویه اجرا می‌شود و موتور آنریل را شامل نمی‌شود",
+      "منتقدان می‌گویند خود اپیک هم از ابزارهای هوش مصنوعی استفاده می‌کند"
+    ],
+    "image_prompts": [
+      "A plain unbranded game controller glowing with soft cyan light on a dark table, a translucent barrier of light like a glass wall in front of it, no text, no letters, no logos, no people, cinematic metaphor for protecting game content",
+      "Colorful abstract cartoon-style game landscape made of glowing low-poly shapes, with a soft violet lock of light floating above it, no characters, no text, no logos, no people, metaphor for locking a game world",
+      "Streams of glowing data particles flowing from a pile of abstract colorful game blocks toward a dark machine shape, blocked midway by a cyan shield of light, no text, no logos, no people, metaphor for blocking AI training data",
+      "A calendar-like grid of glowing squares in a dark space with one square highlighted in bright cyan, no numbers, no text, no letters, no logos, no people, metaphor for a deadline",
+      "Two plain glowing mirror panels facing each other in a dark room, one cyan and one orange, reflecting each other endlessly, no text, no logos, no people, metaphor for a double standard"
+    ]
+  },
+  "sources": [
+    {
+      "name": "Engadget",
+      "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/"
+    },
+    {
+      "name": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/despite-going-all-in-on-ai-and-testing-a-vibe-coded-launcher-epic-games-bans-ai-models-from-training-on-its-games-updated-terms-shield-audio-visual-and-text-ip-including-on-fortnite-and-rocket-league"
+    },
+    {
+      "name": "Kotaku",
+      "url": "https://kotaku.com/tim-sweeney-digs-himself-a-deeper-hole-attempting-to-explain-a-hypocritical-stance-on-ai-2001011653"
+    }
+  ],
+  "hashtags": [
+    "اپیک_گیمز",
+    "فورتنایت",
+    "آموزش_هوش_مصنوعی",
+    "گیمینگ",
+    "هوش_مصنوعی"
+  ]
+}
